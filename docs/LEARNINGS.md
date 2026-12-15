@@ -23,6 +23,13 @@ Canonical log of decisions, wins, fails and incidents for this repo. Newest on t
 
 ## 2026-12
 
+### [2026-12-14] LESSON Theming Nextra 4 from app/theme.css (issue #70, PR #72)
+- **Context:** the docs frame had to take the Operator's Ledger tokens without touching dashboards, which share the Nextra layout.
+- **What we tried:** scope docs-only rules with `article:not(:has([data-pagefind-ignore='all']))`, because each dashboard root carries that attribute.
+- **Outcome:** the home page lost the rules too. Nextra puts `data-pagefind-ignore="all"` on every code block (`div.nextra-code`). The working scope is `article:not(:has([data-pagefind-ignore='all']:not(.nextra-code)))`.
+- **Lesson / rule:** Nextra styles are Tailwind utilities inside `@layer`, so plain unlayered rules in `app/theme.css` win without `!important`. Override the `--x-color-*` variables for colour, and write element rules for weight, measure and line height. Nextra draws article text with `slate-700` / `dark:slate-200`, so those two steps must be body ink. In a static render harness, toggle `dark` with `classList`; setting `className` also removes the next/font variable classes and the font check fails falsely.
+- **Links:** #70, #72
+
 ### [2026-12-14] INCIDENT->FIX Documentation quality red on main from 2026-11-03 to 2026-12-14 (issue #69)
 - **Context:** every main push failed `npm run check` at its last command, `npm audit --omit=dev --audit-level=high` (issue #43). `build`, `smoke` and gitleaks never ran.
 - **What we tried:** `next` 16.3.4 -> 16.5.1 (critical advisory, minor bump) and `npm audit fix` (brace-expansion, cross-spawn, dompurify, sharp, source-map-js, zod). Audit then passed, but `npm run build` failed on every page: `Invalid input: expected nonoptional, received undefined -> at children`.

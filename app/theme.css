@@ -1,0 +1,219 @@
+/* Operator's Ledger theme for the documentation frame (issue #70).
+   Source of every value: DESIGN.md front matter. Do not add a hex that is
+   not in DESIGN.md; derive steps with color-mix instead.
+   Nextra 4 reads Tailwind theme variables (--x-color-*) from @layer theme,
+   so these unlayered :root rules override them. */
+
+:root {
+  --sa-paper: #f6f3eb;
+  --sa-paper-raised: #fcfbf7;
+  --sa-wash: #ebede3;
+  --sa-line: #d5d9cc;
+  --sa-line-strong: #a9b1a6;
+  --sa-ink: #1b2a24;
+  --sa-ink-muted: #5b6a62;
+  --sa-green: #234f45;
+  --sa-green-deep: #17382f;
+  --sa-green-wash: #dfe9e0;
+  --sa-ochre: #9a6a16;
+  --sa-ochre-wash: #f3e7cc;
+  --sa-ok: #2b6a44;
+  --sa-ok-wash: #dcebdc;
+  --sa-bad: #9b2f1f;
+  --sa-bad-wash: #f6dcd5;
+
+  --sa-dark-ground: #121a16;
+  --sa-dark-raised: #182420;
+  --sa-dark-wash: #20302a;
+  --sa-dark-line: #33463d;
+  --sa-dark-ink: #e4e9e0;
+  --sa-dark-ink-muted: #a4b2a8;
+  --sa-dark-green: #a3c3b2;
+  --sa-dark-ochre: #dcb66b;
+  --sa-dark-ok: #9fcaa8;
+  --sa-dark-bad: #eba08f;
+
+  --sa-font-sans: var(--font-sans), 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  --sa-font-mono: var(--font-mono), 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Type: one family for everything, Plex Mono for code. */
+  --x-font-sans: var(--sa-font-sans);
+  --x-font-mono: var(--sa-font-mono);
+  --x-default-font-family: var(--sa-font-sans);
+  --x-default-mono-font-family: var(--sa-font-mono);
+
+  /* The Tinted Neutral Rule: the gray and neutral ramps are built from the
+     paper, line and ink tokens, light to dark. */
+  --x-color-gray-50: var(--sa-paper-raised);
+  --x-color-gray-100: var(--sa-wash);
+  --x-color-gray-200: var(--sa-line);
+  --x-color-gray-300: color-mix(in srgb, var(--sa-line) 50%, var(--sa-line-strong));
+  --x-color-gray-400: var(--sa-line-strong);
+  --x-color-gray-500: var(--sa-ink-muted);
+  --x-color-gray-600: var(--sa-ink-muted);
+  --x-color-gray-700: var(--sa-dark-line);
+  --x-color-gray-800: var(--sa-dark-wash);
+  --x-color-gray-900: var(--sa-ink);
+  --x-color-neutral-50: var(--sa-paper-raised);
+  --x-color-neutral-200: var(--sa-line);
+  --x-color-neutral-300: color-mix(in srgb, var(--sa-line) 50%, var(--sa-line-strong));
+  --x-color-neutral-400: var(--sa-line-strong);
+  --x-color-neutral-500: var(--sa-ink-muted);
+  --x-color-neutral-600: var(--sa-ink-muted);
+  --x-color-neutral-700: var(--sa-dark-line);
+  --x-color-neutral-800: var(--sa-dark-wash);
+  --x-color-neutral-900: var(--sa-dark-raised);
+  --x-color-slate-50: var(--sa-paper-raised);
+  --x-color-slate-100: var(--sa-wash);
+  --x-color-slate-200: var(--sa-line);
+  /* Nextra draws article text in slate-700 (light) and slate-200 (dark):
+     both are body ink, not muted ink or a line colour. */
+  --x-color-slate-700: var(--sa-ink);
+  --x-color-slate-900: var(--sa-ink);
+  --x-color-black: var(--sa-ink);
+  --x-color-white: var(--sa-paper-raised);
+
+  /* Ledger Green is the primary: links, current navigation item, focus. */
+  --x-color-primary-50: var(--sa-green-wash);
+  --x-color-primary-100: var(--sa-green-wash);
+  --x-color-primary-200: var(--sa-green-wash);
+  --x-color-primary-300: var(--sa-line-strong);
+  --x-color-primary-400: var(--sa-green);
+  --x-color-primary-500: var(--sa-green);
+  --x-color-primary-600: var(--sa-green);
+  --x-color-primary-700: var(--sa-green-deep);
+  --x-color-primary-800: var(--sa-green-deep);
+
+  /* Callouts. The One Accent Rule: ochre has exactly one role on the docs
+     frame, the warning callout (the "attention" notice). Note, tip and
+     important callouts use green; error uses bad. */
+  --x-color-yellow-50: var(--sa-ochre-wash);
+  --x-color-yellow-500: var(--sa-ochre);
+  --x-color-yellow-700: var(--sa-ochre);
+  --x-color-blue-100: var(--sa-green-wash);
+  --x-color-blue-400: var(--sa-green);
+  --x-color-blue-600: var(--sa-green);
+  --x-color-blue-700: var(--sa-green);
+  --x-color-blue-900: var(--sa-green-deep);
+  --x-color-purple-100: var(--sa-green-wash);
+  --x-color-purple-400: var(--sa-green);
+  --x-color-purple-600: var(--sa-green);
+  --x-color-purple-900: var(--sa-green-deep);
+  --x-color-green-100: var(--sa-ok-wash);
+  --x-color-green-500: var(--sa-ok);
+  --x-color-green-700: var(--sa-ok);
+  --x-color-green-800: var(--sa-ok);
+  --x-color-green-900: var(--sa-ok);
+  --x-color-red-100: var(--sa-bad-wash);
+  --x-color-red-500: var(--sa-bad);
+  --x-color-red-600: var(--sa-bad);
+  --x-color-red-700: var(--sa-bad);
+  --x-color-red-900: var(--sa-bad);
+
+  --sa-text: var(--sa-ink);
+  --sa-text-muted: var(--sa-ink-muted);
+}
+
+.dark {
+  --x-color-black: var(--sa-dark-ground);
+  --x-color-white: var(--sa-dark-ink);
+  --x-color-slate-200: var(--sa-dark-ink);
+
+  --x-color-primary-100: var(--sa-dark-green);
+  --x-color-primary-400: var(--sa-dark-green);
+  --x-color-primary-500: var(--sa-dark-green);
+  --x-color-primary-600: var(--sa-dark-green);
+
+  --x-color-yellow-500: var(--sa-dark-ochre);
+  --x-color-yellow-700: var(--sa-dark-ochre);
+  --x-color-blue-400: var(--sa-dark-green);
+  --x-color-blue-600: var(--sa-dark-green);
+  --x-color-blue-900: var(--sa-dark-green);
+  --x-color-purple-400: var(--sa-dark-green);
+  --x-color-purple-900: var(--sa-dark-green);
+  --x-color-green-500: var(--sa-dark-ok);
+  --x-color-green-800: var(--sa-dark-ok);
+  --x-color-green-900: var(--sa-dark-ok);
+  --x-color-red-500: var(--sa-dark-bad);
+  --x-color-red-600: var(--sa-dark-bad);
+  --x-color-red-900: var(--sa-dark-bad);
+
+  --sa-text: var(--sa-dark-ink);
+  --sa-text-muted: var(--sa-dark-ink-muted);
+}
+
+body {
+  font-family: var(--sa-font-sans);
+  color: var(--sa-text);
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: var(--sa-font-mono);
+}
+
+/* Tabular numbers wherever figures can be compared. */
+table,
+td,
+th,
+time,
+.nextra-content td,
+.nextra-content th {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Focus ring: 3 px green with 3 px offset. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--x-color-primary-600);
+  outline-offset: 3px;
+}
+
+/* Docs frame (DESIGN.md "Docs frame"). Dashboards mark their root with
+   data-pagefind-ignore="all" (Nextra code blocks carry it too, hence the
+   .nextra-code exception) and keep their own CSS modules, so every rule
+   below skips an article that holds one. */
+article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) {
+  background-color: var(--sa-paper-raised);
+  color: var(--sa-text);
+  font-size: 1rem;
+}
+
+.dark article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) {
+  background-color: var(--sa-dark-raised);
+}
+
+article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) :is(h1, h2, h3, h4, h5, h6) {
+  font-weight: 600;
+}
+
+article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) :is(p, li) {
+  line-height: 1.65;
+}
+
+article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) main > :is(p, ul, ol, blockquote) {
+  max-width: 70ch;
+}
+
+/* Code blocks on wash. */
+article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) pre {
+  background-color: var(--sa-wash);
+}
+
+.dark article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) pre {
+  background-color: var(--sa-dark-wash);
+}
+
+/* Sidebar current item: green wash with ink text, light and dark. */
+aside :is(a, button)[class~='x:bg-primary-100'] {
+  color: var(--sa-text);
+}
+
+/* Search matches: Nextra draws white text on primary-600. In dark mode both
+   are light, so put dark ground text on the light green (about 6.6:1). */
+.dark mark {
+  color: var(--sa-dark-ground);
+}
