@@ -66,7 +66,9 @@
   --x-color-slate-50: var(--sa-paper-raised);
   --x-color-slate-100: var(--sa-wash);
   --x-color-slate-200: var(--sa-line);
-  --x-color-slate-700: var(--sa-ink-muted);
+  /* Nextra draws article text in slate-700 (light) and slate-200 (dark):
+     both are body ink, not muted ink or a line colour. */
+  --x-color-slate-700: var(--sa-ink);
   --x-color-slate-900: var(--sa-ink);
   --x-color-black: var(--sa-ink);
   --x-color-white: var(--sa-paper-raised);
@@ -115,6 +117,7 @@
 .dark {
   --x-color-black: var(--sa-dark-ground);
   --x-color-white: var(--sa-dark-ink);
+  --x-color-slate-200: var(--sa-dark-ink);
 
   --x-color-primary-100: var(--sa-dark-green);
   --x-color-primary-400: var(--sa-dark-green);
@@ -167,4 +170,50 @@ button:focus-visible,
 input:focus-visible {
   outline: 3px solid var(--x-color-primary-600);
   outline-offset: 3px;
+}
+
+/* Docs frame (DESIGN.md "Docs frame"). Dashboards mark their root with
+   data-pagefind-ignore="all" (Nextra code blocks carry it too, hence the
+   .nextra-code exception) and keep their own CSS modules, so every rule
+   below skips an article that holds one. */
+article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) {
+  background-color: var(--sa-paper-raised);
+  color: var(--sa-text);
+  font-size: 1rem;
+}
+
+.dark article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) {
+  background-color: var(--sa-dark-raised);
+}
+
+article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) :is(h1, h2, h3, h4, h5, h6) {
+  font-weight: 600;
+}
+
+article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) :is(p, li) {
+  line-height: 1.65;
+}
+
+article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) main > :is(p, ul, ol, blockquote) {
+  max-width: 70ch;
+}
+
+/* Code blocks on wash. */
+article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) pre {
+  background-color: var(--sa-wash);
+}
+
+.dark article:not(:has([data-pagefind-ignore='all']:not(.nextra-code))) pre {
+  background-color: var(--sa-dark-wash);
+}
+
+/* Sidebar current item: green wash with ink text, light and dark. */
+aside :is(a, button)[class~='x:bg-primary-100'] {
+  color: var(--sa-text);
+}
+
+/* Search matches: Nextra draws white text on primary-600. In dark mode both
+   are light, so put dark ground text on the light green (about 6.6:1). */
+.dark mark {
+  color: var(--sa-dark-ground);
 }
