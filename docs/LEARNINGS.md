@@ -4,6 +4,7 @@ Canonical log of decisions, wins, fails and incidents for this repo. Newest on t
 
 ## Recent Lessons
 
+- A security bump of a transitive validator (zod) can break a framework that validates its own props. After `npm audit fix`, run `npm run build`, not only `npm run check`. A red `npm audit` step hides every later step, so main was red for six weeks before the build break was visible.
 - Before describing a scheduled job, read its job record (last status, last error, delivery error). An enabled job with retired alert delivery can fail nightly with no visible signal.
 - A validator written against a fixture fails closed on the first real record: run the live file through the reader before shipping, and clip display-only prose (method notes, definitions, provenance sentences) instead of rejecting the page. Strictness belongs on identifiers, dates and numbers.
 - A text mask applied to every string field also eats hex identifiers (contract hash, commit sha): validate identifiers raw, exempt them explicitly in the "no digit run survives" test, and walk string values only (numbers carry long digit runs legitimately).
@@ -19,6 +20,17 @@ Canonical log of decisions, wins, fails and incidents for this repo. Newest on t
 - `scripts/check-docs.mjs` forbids absolute home paths in every text file (docs, scripts, this log): use `os.homedir()` in scripts and relative paths in docs.
 - Validate a snapshot twice: build → validate → serialize → validate. The normalized shape must be accepted by its own validator.
 - Loop over shell commands from a `#!/bin/bash` script file, not from the agent's zsh (unquoted `$step` is not word-split there).
+
+## 2026-12
+
+### [2026-12-14] INCIDENT->FIX Documentation quality red on main from 2026-11-03 to 2026-12-14 (issue #69)
+- **Context:** every main push failed `npm run check` at its last command, `npm audit --omit=dev --audit-level=high` (issue #43). `build`, `smoke` and gitleaks never ran.
+- **What we tried:** `next` 16.3.4 -> 16.5.1 (critical advisory, minor bump) and `npm audit fix` (brace-expansion, cross-spawn, dompurify, sharp, source-map-js, zod). Audit then passed, but `npm run build` failed on every page: `Invalid input: expected nonoptional, received undefined -> at children`.
+- **Root cause:** nextra-theme-docs 4.6.1 `Layout` removes `children` from its props, then validates the rest with `LayoutPropsSchema`, where `children` is required. zod 4.3.6 accepted the missing key; zod >= 4.6.6 (the patched versions) rejects it. No nextra release fixes it (4.6.1 is latest).
+- **Fix:** `scripts/patch-nextra-zod.mjs` runs on `postinstall` and makes that one schema field optional. It is idempotent and exits 1 if the file shape changes, and `npm run check` runs it with `--check`. The remaining audit findings (katex, minimatch through nextra) are low or moderate.
+- **Second break (Vercel only):** with Next 16.5.1 Vercel runs its Next.js adapter (`NEXT_ENABLE_ADAPTER=1`). The adapter writes page HTML to `.next/output/functions/<route>.prerender-fallback.html`, leaves none in `.next/server/app`, and copies `public/` during `next build`. `postbuild` Pagefind found 0 pages and failed. `scripts/pagefind-index.mjs` stages that HTML as `<route>.html` and writes the index to `.next/output/static/_pagefind` (58 pages, same as the plain build). Reproduce locally with `NEXT_ADAPTER_PATH=<@vercel/next>/dist/adapter/index.js NEXT_ADAPTER_VERCEL_CONFIG='{}' next build`.
+- **Lesson / rule:** after a dependency security bump, run the full CI sequence locally (check, build, smoke) and wait for the Vercel preview: GitHub CI does not run the Vercel adapter. Remove the patch script when nextra ships a fix.
+- **Links:** #69, #43
 
 ## 2026-11
 

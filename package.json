@@ -6,15 +6,16 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "postbuild": "pagefind --site .next/server/app --output-path public/_pagefind",
+    "postbuild": "node scripts/pagefind-index.mjs",
     "start": "next start",
+    "postinstall": "node scripts/patch-nextra-zod.mjs",
     "smoke": "node scripts/smoke-site.mjs",
     "docs:generate": "node scripts/generate-system-registry.mjs && node scripts/generate-estate-pages.mjs && node scripts/generate-agent-exports.mjs",
     "docs:audit-estate": "node scripts/audit-estate.mjs && node scripts/generate-estate-pages.mjs",
     "docs:verify-live": "node scripts/verify-live-registry.mjs",
     "docs:check": "node scripts/generate-system-registry.mjs --check && node scripts/generate-estate-pages.mjs --check && node scripts/generate-agent-exports.mjs --check && node scripts/check-agent-export.mjs && node scripts/check-docs.mjs",
     "test:business": "node --test scripts/test-business.mjs",
-    "check": "npm run test:business && npm run test:finance && npm run test:cash && npm run test:metrics && npm run docs:check && npm audit --omit=dev --audit-level=high",
+    "check": "npm run test:business && npm run test:finance && npm run test:cash && npm run test:metrics && npm run docs:check && node scripts/patch-nextra-zod.mjs --check && npm audit --omit=dev --audit-level=high",
     "test:finance": "node --test scripts/test-finance.mjs scripts/test-finance-snapshot.mjs",
     "test:cash": "node --test scripts/test-cash.mjs scripts/test-cash-builder.mjs",
     "test:metrics": "node --test scripts/test-metrics.mjs",
@@ -35,7 +36,7 @@
     "node": ">=20.9.0"
   },
   "dependencies": {
-    "next": "16.3.4",
+    "next": "16.5.1",
     "next-auth": "^5.0.0-beta.32",
     "nextra": "^4.6.1",
     "nextra-theme-docs": "^4.6.1",
