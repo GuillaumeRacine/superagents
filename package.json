@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "postbuild": "pagefind --site .next/server/app --output-path public/_pagefind",
+    "postbuild": "node scripts/pagefind-index.mjs",
     "start": "next start",
     "postinstall": "node scripts/patch-nextra-zod.mjs",
     "smoke": "node scripts/smoke-site.mjs",
