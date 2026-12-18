@@ -23,6 +23,11 @@ Canonical log of decisions, wins, fails and incidents for this repo. Newest on t
 
 ## 2026-12
 
+### [2026-12-18] P6 outcomes
+
+- [2026-12-18] P6 #69 Documentation quality red: main green since PR #71; moved; incident already recorded.
+- [2026-12-18] P6 #43 npm audit: main green since PR #71; moved.
+
 ### [2026-12-14] LESSON Theming Nextra 4 from app/theme.css (issue #70, PR #72)
 - **Context:** the docs frame had to take the Operator's Ledger tokens without touching dashboards, which share the Nextra layout.
 - **What we tried:** scope docs-only rules with `article:not(:has([data-pagefind-ignore='all']))`, because each dashboard root carries that attribute.
