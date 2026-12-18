@@ -1,46 +1,46 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-02T23:08:25.165Z",
+  "asOf": "2026-12-18T21:40:50.777Z",
   "scope": "All repositories accessible to the authenticated GitHub account through ownership, organization membership, or collaboration were scanned by tree and selected documentation/configuration surfaces. Results published here are sanitized; private names, private content, and credentials were not copied.",
   "repositoryEstate": {
-    "total": 168,
+    "total": 174,
     "ownersAndOrganizations": 4,
-    "active": 136,
-    "archived": 32,
-    "private": 102,
+    "active": 143,
+    "archived": 31,
+    "private": 108,
     "public": 66,
     "forks": 1,
-    "repositoriesAccountedFor": 168,
-    "treesScanned": 160,
+    "repositoriesAccountedFor": 174,
+    "treesScanned": 166,
     "emptyRepositories": 8,
     "scanFailures": 0,
     "truncatedTrees": 0,
-    "declarationFilesSelected": 738,
-    "declarationFilesScanned": 738,
+    "declarationFilesSelected": 775,
+    "declarationFilesScanned": 775,
     "declarationFilesFailed": 0
   },
   "documentationCoverage": {
-    "repositoriesWithDocumentation": 153,
-    "repositoriesWithRootReadme": 142,
-    "repositoriesWithDocsDirectory": 63,
-    "repositoriesWithAgentInstructions": 78,
-    "repositoriesWithWorkflows": 30,
-    "totalDocumentationFiles": 12670,
-    "agenticRepositories": 95,
-    "agenticRepositoriesWithInstructions": 78,
-    "activeRepositoriesWithDocumentation": 126,
-    "activeRepositoriesWithRootReadme": 116,
-    "activeRepositoriesWithAgentInstructions": 69,
-    "activeAgenticRepositories": 82,
-    "activeAgenticRepositoriesWithInstructions": 69
+    "repositoriesWithDocumentation": 159,
+    "repositoriesWithRootReadme": 148,
+    "repositoriesWithDocsDirectory": 67,
+    "repositoriesWithAgentInstructions": 83,
+    "repositoriesWithWorkflows": 32,
+    "totalDocumentationFiles": 12935,
+    "agenticRepositories": 99,
+    "agenticRepositoriesWithInstructions": 83,
+    "activeRepositoriesWithDocumentation": 133,
+    "activeRepositoriesWithRootReadme": 123,
+    "activeRepositoriesWithAgentInstructions": 75,
+    "activeAgenticRepositories": 87,
+    "activeAgenticRepositoriesWithInstructions": 75
   },
   "localCoverage": {
-    "checkoutDirectories": 86,
-    "uniqueGithubRemotes": 55,
-    "ownedGithubRemotes": 47,
-    "estateGithubRemotes": 47,
-    "externalGithubRemotes": 8,
-    "duplicateCheckoutDirectories": 31,
+    "checkoutDirectories": 83,
+    "uniqueGithubRemotes": 44,
+    "ownedGithubRemotes": 40,
+    "estateGithubRemotes": 40,
+    "externalGithubRemotes": 4,
+    "duplicateCheckoutDirectories": 39,
     "ownedCheckoutsOutsideCodeRoot": 2
   },
   "repositoryCatalog": [
@@ -249,10 +249,10 @@
       "scanState": "tree-scanned",
       "documentation": true,
       "rootReadme": true,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 1
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 2
     },
     {
       "id": "private-016",
@@ -308,7 +308,7 @@
       "agentic": true,
       "agentInstructions": false,
       "instructionStatus": "gap",
-      "componentClasses": 7
+      "componentClasses": 6
     },
     {
       "id": "private-020",
@@ -322,10 +322,24 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 7
+      "componentClasses": 1
     },
     {
       "id": "private-021",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 7
+    },
+    {
+      "id": "private-022",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -339,7 +353,7 @@
       "componentClasses": 0
     },
     {
-      "id": "private-022",
+      "id": "private-023",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -353,7 +367,7 @@
       "componentClasses": 10
     },
     {
-      "id": "private-023",
+      "id": "private-024",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -367,7 +381,7 @@
       "componentClasses": 0
     },
     {
-      "id": "private-024",
+      "id": "private-025",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -381,7 +395,7 @@
       "componentClasses": 6
     },
     {
-      "id": "private-025",
+      "id": "private-026",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -395,7 +409,7 @@
       "componentClasses": 0
     },
     {
-      "id": "private-026",
+      "id": "private-027",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -409,7 +423,7 @@
       "componentClasses": 0
     },
     {
-      "id": "private-027",
+      "id": "private-028",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -423,7 +437,7 @@
       "componentClasses": 7
     },
     {
-      "id": "private-028",
+      "id": "private-029",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -437,7 +451,7 @@
       "componentClasses": 5
     },
     {
-      "id": "private-029",
+      "id": "private-030",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -451,7 +465,7 @@
       "componentClasses": 6
     },
     {
-      "id": "private-030",
+      "id": "private-031",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -465,20 +479,6 @@
       "componentClasses": 2
     },
     {
-      "id": "private-031",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 10
-    },
-    {
       "id": "private-032",
       "url": null,
       "visibility": "private",
@@ -488,15 +488,15 @@
       "documentation": true,
       "rootReadme": true,
       "agentic": true,
-      "agentInstructions": false,
-      "instructionStatus": "gap",
-      "componentClasses": 1
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 11
     },
     {
       "id": "private-033",
       "url": null,
       "visibility": "private",
-      "lifecycle": "archived",
+      "lifecycle": "active",
       "fork": false,
       "scanState": "tree-scanned",
       "documentation": true,
@@ -504,7 +504,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 3
+      "componentClasses": 2
     },
     {
       "id": "private-034",
@@ -518,7 +518,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 8
+      "componentClasses": 6
     },
     {
       "id": "private-035",
@@ -532,7 +532,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 14
+      "componentClasses": 8
     },
     {
       "id": "private-036",
@@ -546,7 +546,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 4
+      "componentClasses": 14
     },
     {
       "id": "private-037",
@@ -574,7 +574,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 6
+      "componentClasses": 5
     },
     {
       "id": "private-039",
@@ -588,7 +588,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 7
+      "componentClasses": 6
     },
     {
       "id": "private-040",
@@ -602,7 +602,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 8
+      "componentClasses": 7
     },
     {
       "id": "private-041",
@@ -613,10 +613,10 @@
       "scanState": "tree-scanned",
       "documentation": true,
       "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 2
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 0
     },
     {
       "id": "private-042",
@@ -630,7 +630,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 1
+      "componentClasses": 8
     },
     {
       "id": "private-043",
@@ -644,10 +644,38 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 14
+      "componentClasses": 2
     },
     {
       "id": "private-044",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 1
+    },
+    {
+      "id": "private-045",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 14
+    },
+    {
+      "id": "private-046",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -661,7 +689,7 @@
       "componentClasses": 1
     },
     {
-      "id": "private-045",
+      "id": "private-047",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -673,34 +701,6 @@
       "agentInstructions": false,
       "instructionStatus": "gap",
       "componentClasses": 1
-    },
-    {
-      "id": "private-046",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 3
-    },
-    {
-      "id": "private-047",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 3
     },
     {
       "id": "private-048",
@@ -714,38 +714,10 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 3
+      "componentClasses": 4
     },
     {
       "id": "private-049",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": false,
-      "agentic": true,
-      "agentInstructions": false,
-      "instructionStatus": "gap",
-      "componentClasses": 2
-    },
-    {
-      "id": "private-050",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 2
-    },
-    {
-      "id": "private-051",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -756,7 +728,35 @@
       "agentic": false,
       "agentInstructions": false,
       "instructionStatus": "not-applicable",
-      "componentClasses": 0
+      "componentClasses": 1
+    },
+    {
+      "id": "private-050",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 1
+    },
+    {
+      "id": "private-051",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 3
     },
     {
       "id": "private-052",
@@ -770,10 +770,24 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 1
+      "componentClasses": 3
     },
     {
       "id": "private-053",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": false,
+      "agentic": true,
+      "agentInstructions": false,
+      "instructionStatus": "gap",
+      "componentClasses": 2
+    },
+    {
+      "id": "private-054",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -784,21 +798,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 7
-    },
-    {
-      "id": "private-054",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "empty",
-      "documentation": false,
-      "rootReadme": false,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 0
+      "componentClasses": 2
     },
     {
       "id": "private-055",
@@ -812,7 +812,7 @@
       "agentic": false,
       "agentInstructions": false,
       "instructionStatus": "not-applicable",
-      "componentClasses": 1
+      "componentClasses": 0
     },
     {
       "id": "private-056",
@@ -823,10 +823,10 @@
       "scanState": "tree-scanned",
       "documentation": true,
       "rootReadme": true,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 0
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 1
     },
     {
       "id": "private-057",
@@ -840,10 +840,66 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 8
+      "componentClasses": 7
     },
     {
       "id": "private-058",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "empty",
+      "documentation": false,
+      "rootReadme": false,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 0
+    },
+    {
+      "id": "private-059",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 1
+    },
+    {
+      "id": "private-060",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 7
+    },
+    {
+      "id": "private-061",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 8
+    },
+    {
+      "id": "private-062",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -857,7 +913,7 @@
       "componentClasses": 6
     },
     {
-      "id": "private-059",
+      "id": "private-063",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -871,7 +927,7 @@
       "componentClasses": 2
     },
     {
-      "id": "private-060",
+      "id": "private-064",
       "url": null,
       "visibility": "private",
       "lifecycle": "archived",
@@ -885,7 +941,7 @@
       "componentClasses": 0
     },
     {
-      "id": "private-061",
+      "id": "private-065",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -899,88 +955,32 @@
       "componentClasses": 15
     },
     {
-      "id": "private-062",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 0
-    },
-    {
-      "id": "private-063",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 0
-    },
-    {
-      "id": "private-064",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 0
-    },
-    {
-      "id": "private-065",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "archived",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": false,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 9
-    },
-    {
       "id": "private-066",
       "url": null,
       "visibility": "private",
-      "lifecycle": "archived",
+      "lifecycle": "active",
       "fork": false,
       "scanState": "tree-scanned",
       "documentation": true,
       "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 2
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 0
     },
     {
       "id": "private-067",
       "url": null,
       "visibility": "private",
-      "lifecycle": "archived",
+      "lifecycle": "active",
       "fork": false,
       "scanState": "tree-scanned",
       "documentation": true,
       "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 1
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 0
     },
     {
       "id": "private-068",
@@ -1005,30 +1005,30 @@
       "scanState": "tree-scanned",
       "documentation": true,
       "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 10
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 1
     },
     {
       "id": "private-070",
       "url": null,
       "visibility": "private",
-      "lifecycle": "active",
+      "lifecycle": "archived",
       "fork": false,
       "scanState": "tree-scanned",
       "documentation": true,
-      "rootReadme": true,
+      "rootReadme": false,
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 17
+      "componentClasses": 9
     },
     {
       "id": "private-071",
       "url": null,
       "visibility": "private",
-      "lifecycle": "active",
+      "lifecycle": "archived",
       "fork": false,
       "scanState": "tree-scanned",
       "documentation": true,
@@ -1036,13 +1036,13 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 4
+      "componentClasses": 2
     },
     {
       "id": "private-072",
       "url": null,
       "visibility": "private",
-      "lifecycle": "active",
+      "lifecycle": "archived",
       "fork": false,
       "scanState": "tree-scanned",
       "documentation": true,
@@ -1050,7 +1050,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 8
+      "componentClasses": 1
     },
     {
       "id": "private-073",
@@ -1064,7 +1064,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 18
+      "componentClasses": 2
     },
     {
       "id": "private-074",
@@ -1072,13 +1072,13 @@
       "visibility": "private",
       "lifecycle": "active",
       "fork": false,
-      "scanState": "empty",
-      "documentation": false,
-      "rootReadme": false,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 0
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 10
     },
     {
       "id": "private-075",
@@ -1088,140 +1088,14 @@
       "fork": false,
       "scanState": "tree-scanned",
       "documentation": true,
-      "rootReadme": false,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 0
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 16
     },
     {
       "id": "private-076",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 0
-    },
-    {
-      "id": "private-077",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": false,
-      "instructionStatus": "gap",
-      "componentClasses": 2
-    },
-    {
-      "id": "private-078",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 1
-    },
-    {
-      "id": "private-079",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": false,
-      "instructionStatus": "gap",
-      "componentClasses": 0
-    },
-    {
-      "id": "private-080",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": false,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 1
-    },
-    {
-      "id": "private-081",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "archived",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": false,
-      "instructionStatus": "gap",
-      "componentClasses": 0
-    },
-    {
-      "id": "private-082",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "archived",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 2
-    },
-    {
-      "id": "private-083",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": false,
-      "rootReadme": false,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 0
-    },
-    {
-      "id": "private-084",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 8
-    },
-    {
-      "id": "private-085",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -1235,7 +1109,7 @@
       "componentClasses": 5
     },
     {
-      "id": "private-086",
+      "id": "private-077",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -1246,10 +1120,80 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 4
+      "componentClasses": 8
     },
     {
-      "id": "private-087",
+      "id": "private-078",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 18
+    },
+    {
+      "id": "private-079",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "empty",
+      "documentation": false,
+      "rootReadme": false,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 0
+    },
+    {
+      "id": "private-080",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": false,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 0
+    },
+    {
+      "id": "private-081",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 0
+    },
+    {
+      "id": "private-082",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": false,
+      "instructionStatus": "gap",
+      "componentClasses": 2
+    },
+    {
+      "id": "private-083",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -1261,6 +1205,62 @@
       "agentInstructions": true,
       "instructionStatus": "present",
       "componentClasses": 1
+    },
+    {
+      "id": "private-084",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": false,
+      "instructionStatus": "gap",
+      "componentClasses": 0
+    },
+    {
+      "id": "private-085",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": false,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 1
+    },
+    {
+      "id": "private-086",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "archived",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": false,
+      "instructionStatus": "gap",
+      "componentClasses": 0
+    },
+    {
+      "id": "private-087",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "archived",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 2
     },
     {
       "id": "private-088",
@@ -1269,12 +1269,12 @@
       "lifecycle": "active",
       "fork": false,
       "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": true,
-      "agentInstructions": true,
-      "instructionStatus": "present",
-      "componentClasses": 1
+      "documentation": false,
+      "rootReadme": false,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 0
     },
     {
       "id": "private-089",
@@ -1288,7 +1288,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 3
+      "componentClasses": 8
     },
     {
       "id": "private-090",
@@ -1302,7 +1302,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 4
+      "componentClasses": 5
     },
     {
       "id": "private-091",
@@ -1316,7 +1316,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 3
+      "componentClasses": 4
     },
     {
       "id": "private-092",
@@ -1328,9 +1328,9 @@
       "documentation": true,
       "rootReadme": true,
       "agentic": true,
-      "agentInstructions": false,
-      "instructionStatus": "gap",
-      "componentClasses": 3
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 1
     },
     {
       "id": "private-093",
@@ -1341,9 +1341,9 @@
       "scanState": "tree-scanned",
       "documentation": true,
       "rootReadme": true,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
       "componentClasses": 1
     },
     {
@@ -1358,7 +1358,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 4
+      "componentClasses": 3
     },
     {
       "id": "private-095",
@@ -1372,7 +1372,7 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 2
+      "componentClasses": 4
     },
     {
       "id": "private-096",
@@ -1382,7 +1382,7 @@
       "fork": false,
       "scanState": "tree-scanned",
       "documentation": true,
-      "rootReadme": false,
+      "rootReadme": true,
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
@@ -1397,10 +1397,10 @@
       "scanState": "tree-scanned",
       "documentation": true,
       "rootReadme": true,
-      "agentic": false,
+      "agentic": true,
       "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 1
+      "instructionStatus": "gap",
+      "componentClasses": 3
     },
     {
       "id": "private-098",
@@ -1414,7 +1414,7 @@
       "agentic": false,
       "agentInstructions": false,
       "instructionStatus": "not-applicable",
-      "componentClasses": 0
+      "componentClasses": 1
     },
     {
       "id": "private-099",
@@ -1428,24 +1428,10 @@
       "agentic": true,
       "agentInstructions": true,
       "instructionStatus": "present",
-      "componentClasses": 10
+      "componentClasses": 4
     },
     {
       "id": "private-100",
-      "url": null,
-      "visibility": "private",
-      "lifecycle": "active",
-      "fork": false,
-      "scanState": "tree-scanned",
-      "documentation": true,
-      "rootReadme": true,
-      "agentic": false,
-      "agentInstructions": false,
-      "instructionStatus": "not-applicable",
-      "componentClasses": 1
-    },
-    {
-      "id": "private-101",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -1459,7 +1445,105 @@
       "componentClasses": 2
     },
     {
+      "id": "private-101",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": false,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 3
+    },
+    {
       "id": "private-102",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 1
+    },
+    {
+      "id": "private-103",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 0
+    },
+    {
+      "id": "private-104",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 10
+    },
+    {
+      "id": "private-105",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 1
+    },
+    {
+      "id": "private-106",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": false,
+      "agentInstructions": false,
+      "instructionStatus": "not-applicable",
+      "componentClasses": 1
+    },
+    {
+      "id": "private-107",
+      "url": null,
+      "visibility": "private",
+      "lifecycle": "active",
+      "fork": false,
+      "scanState": "tree-scanned",
+      "documentation": true,
+      "rootReadme": true,
+      "agentic": true,
+      "agentInstructions": true,
+      "instructionStatus": "present",
+      "componentClasses": 6
+    },
+    {
+      "id": "private-108",
       "url": null,
       "visibility": "private",
       "lifecycle": "active",
@@ -2399,7 +2483,7 @@
   ],
   "devicePolicy": {
     "source": "STANDARD.md",
-    "revision": "054d441c0ccc4142",
+    "revision": "b6ffe2cdde0d11fd",
     "abletonException": false,
     "deviceRowsParsed": 3
   },
@@ -2434,7 +2518,7 @@
       "GitHub",
       "Code and shipped documentation",
       "live-scanned",
-      "168 accessible repositories across 4 owners or organizations; 160 trees scanned"
+      "174 accessible repositories across 4 owners or organizations; 166 trees scanned"
     ],
     [
       "Context control plane",
@@ -2452,7 +2536,7 @@
       "Hermes state",
       "Profiles, schedules, skills, and delivery state",
       "live-local",
-      "93 jobs; 38 enabled; 55 paused"
+      "130 jobs; 68 enabled; 62 paused"
     ],
     [
       "Google Drive",
@@ -2463,8 +2547,8 @@
     [
       "iCloud",
       "Apple-native data",
-      "host-visible",
-      "20 top-level host-visible directories; content not enumerated"
+      "unavailable",
+      "Directory listing timed out on the audit host. No content was inspected."
     ],
     [
       "1Password",
@@ -2488,11 +2572,11 @@
   "integrationFingerprints": [
     {
       "name": "1password",
-      "activeRepositoryReferences": 21
+      "activeRepositoryReferences": 25
     },
     {
       "name": "anthropic",
-      "activeRepositoryReferences": 86
+      "activeRepositoryReferences": 92
     },
     {
       "name": "clerk",
@@ -2500,27 +2584,27 @@
     },
     {
       "name": "discord",
-      "activeRepositoryReferences": 3
+      "activeRepositoryReferences": 4
     },
     {
       "name": "dropbox",
-      "activeRepositoryReferences": 8
+      "activeRepositoryReferences": 9
     },
     {
       "name": "firecrawl",
-      "activeRepositoryReferences": 9
+      "activeRepositoryReferences": 10
     },
     {
       "name": "gemini",
-      "activeRepositoryReferences": 9
+      "activeRepositoryReferences": 11
     },
     {
       "name": "github",
-      "activeRepositoryReferences": 85
+      "activeRepositoryReferences": 90
     },
     {
       "name": "google-services",
-      "activeRepositoryReferences": 37
+      "activeRepositoryReferences": 42
     },
     {
       "name": "ghost",
@@ -2536,7 +2620,7 @@
     },
     {
       "name": "notion",
-      "activeRepositoryReferences": 20
+      "activeRepositoryReferences": 23
     },
     {
       "name": "openai",
@@ -2552,7 +2636,7 @@
     },
     {
       "name": "resend",
-      "activeRepositoryReferences": 12
+      "activeRepositoryReferences": 13
     },
     {
       "name": "sentry",
@@ -2560,27 +2644,27 @@
     },
     {
       "name": "shopify",
-      "activeRepositoryReferences": 35
+      "activeRepositoryReferences": 38
     },
     {
       "name": "slack",
-      "activeRepositoryReferences": 23
+      "activeRepositoryReferences": 29
     },
     {
       "name": "spotify",
-      "activeRepositoryReferences": 7
+      "activeRepositoryReferences": 8
     },
     {
       "name": "sqlite",
-      "activeRepositoryReferences": 20
+      "activeRepositoryReferences": 23
     },
     {
       "name": "stripe",
-      "activeRepositoryReferences": 10
+      "activeRepositoryReferences": 12
     },
     {
       "name": "substack",
-      "activeRepositoryReferences": 14
+      "activeRepositoryReferences": 15
     },
     {
       "name": "supabase",
@@ -2588,15 +2672,15 @@
     },
     {
       "name": "telegram",
-      "activeRepositoryReferences": 10
+      "activeRepositoryReferences": 11
     },
     {
       "name": "vercel",
-      "activeRepositoryReferences": 45
+      "activeRepositoryReferences": 51
     },
     {
       "name": "x-twitter",
-      "activeRepositoryReferences": 16
+      "activeRepositoryReferences": 17
     }
   ],
   "agenticComponents": [
@@ -2604,10 +2688,10 @@
       "id": "instruction-layers",
       "title": "Agent instruction layers",
       "definition": "Repository or directory policy files consumed by agent runtimes.",
-      "allRepositories": 78,
-      "allFiles": 131,
-      "activeRepositories": 69,
-      "activeFiles": 113,
+      "allRepositories": 83,
+      "allFiles": 142,
+      "activeRepositories": 75,
+      "activeFiles": 126,
       "publicExamples": [
         "GuillaumeRacine/limitless_MVP:CLAUDE.md",
         "GuillaumeRacine/ensemble_prototypes:CLAUDE.md",
@@ -2618,10 +2702,10 @@
       "id": "agent-definitions",
       "title": "Agent and subagent definitions",
       "definition": "Named agent, subagent, coach, or specialist definition files.",
-      "allRepositories": 27,
-      "allFiles": 328,
-      "activeRepositories": 25,
-      "activeFiles": 285,
+      "allRepositories": 28,
+      "allFiles": 350,
+      "activeRepositories": 26,
+      "activeFiles": 307,
       "publicExamples": [
         "GuillaumeRacine/ensemble_prototypes:.claude/agents/idea.md",
         "GuillaumeRacine/ensemble_prototypes:.claude/agents/launch.md",
@@ -2632,10 +2716,10 @@
       "id": "skill-manifests",
       "title": "Skill manifests",
       "definition": "SKILL.md packages and repository-owned skill definitions.",
-      "allRepositories": 20,
-      "allFiles": 801,
-      "activeRepositories": 19,
-      "activeFiles": 800,
+      "allRepositories": 23,
+      "allFiles": 796,
+      "activeRepositories": 23,
+      "activeFiles": 796,
       "publicExamples": [
         "GuillaumeRacine/KAI_Ensembl3:skills/Agents/SKILL.md",
         "GuillaumeRacine/KAI_Ensembl3:skills/Browser/SKILL.md",
@@ -2646,10 +2730,10 @@
       "id": "commands",
       "title": "Commands and slash actions",
       "definition": "Reusable command definitions exposed to an agent runtime.",
-      "allRepositories": 13,
-      "allFiles": 224,
-      "activeRepositories": 12,
-      "activeFiles": 215,
+      "allRepositories": 14,
+      "allFiles": 226,
+      "activeRepositories": 13,
+      "activeFiles": 217,
       "publicExamples": [
         "GuillaumeRacine/present-agent2:.claude/commands/README.md",
         "GuillaumeRacine/present-agent2:.claude/commands/build.md",
@@ -2661,9 +2745,9 @@
       "title": "Prompt definitions",
       "definition": "Repository-owned prompt templates, system prompts, and prompt packs.",
       "allRepositories": 10,
-      "allFiles": 56,
+      "allFiles": 57,
       "activeRepositories": 10,
-      "activeFiles": 56,
+      "activeFiles": 57,
       "publicExamples": [
         "GuillaumeRacine/hermes-agent:optional-skills/creative/baoyu-article-illustrator/prompts/system.md"
       ]
@@ -2673,9 +2757,9 @@
       "title": "MCP definitions",
       "definition": "MCP server, client, tool, and configuration definitions.",
       "allRepositories": 13,
-      "allFiles": 102,
+      "allFiles": 107,
       "activeRepositories": 13,
-      "activeFiles": 102,
+      "activeFiles": 107,
       "publicExamples": [
         "GuillaumeRacine/Tao-promotion:mcp-server/README.md",
         "GuillaumeRacine/Tao-promotion:mcp-server/package-lock.json",
@@ -2712,10 +2796,10 @@
       "id": "automations-and-schedules",
       "title": "Automations and schedules",
       "definition": "GitHub workflows, cron definitions, automations, and scheduled job declarations.",
-      "allRepositories": 31,
-      "allFiles": 178,
-      "activeRepositories": 30,
-      "activeFiles": 176,
+      "allRepositories": 32,
+      "allFiles": 193,
+      "activeRepositories": 31,
+      "activeFiles": 191,
       "publicExamples": [
         "GuillaumeRacine/DN_Model:.github/workflows/ci.yml",
         "GuillaumeRacine/defi-pool-dashboard:jobs/README.md",
@@ -2726,10 +2810,10 @@
       "id": "profiles-and-personas",
       "title": "Profiles and personas",
       "definition": "Runtime profiles, personas, souls, and role definitions.",
-      "allRepositories": 8,
-      "allFiles": 2236,
-      "activeRepositories": 7,
-      "activeFiles": 2235,
+      "allRepositories": 9,
+      "allFiles": 2237,
+      "activeRepositories": 8,
+      "activeFiles": 2236,
       "publicExamples": [
         "GuillaumeRacine/present-agent2:src/test/personas/test-personas.ts",
         "GuillaumeRacine/hermes-agent:apps/desktop/src/app/profiles/create-profile-dialog.tsx",
@@ -2741,9 +2825,9 @@
       "title": "Context and memory assets",
       "definition": "Curated context, memory, knowledge, and retrieval declarations used by agents.",
       "allRepositories": 17,
-      "allFiles": 1325,
+      "allFiles": 1465,
       "activeRepositories": 14,
-      "activeFiles": 1322,
+      "activeFiles": 1462,
       "publicExamples": [
         "GuillaumeRacine/emailLLM2:app/api/ai/context/route.ts",
         "GuillaumeRacine/crypto-web-monitor:Present-Agent/src/web/components/memory/MemoryDrawer.tsx",
@@ -2754,10 +2838,10 @@
       "id": "orchestration-graphs",
       "title": "Orchestration graphs and pipelines",
       "definition": "Multi-step agent graphs, pipelines, and workflow orchestration definitions.",
-      "allRepositories": 33,
-      "allFiles": 492,
-      "activeRepositories": 31,
-      "activeFiles": 487,
+      "allRepositories": 35,
+      "allFiles": 506,
+      "activeRepositories": 33,
+      "activeFiles": 501,
       "publicExamples": [
         "GuillaumeRacine/DN_Model:.github/workflows/ci.yml",
         "GuillaumeRacine/Transcripts_Automated:.github/workflows/backfill.yml",
@@ -2768,10 +2852,10 @@
       "id": "evaluation-and-proof",
       "title": "Evaluation, observability, and proof",
       "definition": "Evals, evidence contracts, proof bundles, audits, and agent observability assets.",
-      "allRepositories": 19,
-      "allFiles": 869,
-      "activeRepositories": 19,
-      "activeFiles": 869,
+      "allRepositories": 21,
+      "allFiles": 1243,
+      "activeRepositories": 21,
+      "activeFiles": 1243,
       "publicExamples": [
         "GuillaumeRacine/hermes-agent:docs/observability/README.md",
         "GuillaumeRacine/hermes-agent:plugins/observability/langfuse/README.md",
@@ -2782,10 +2866,10 @@
       "id": "tools-and-connectors",
       "title": "Tools and connectors",
       "definition": "Repository-owned tools, connectors, integrations, and callable capability definitions.",
-      "allRepositories": 11,
-      "allFiles": 660,
-      "activeRepositories": 11,
-      "activeFiles": 660,
+      "allRepositories": 14,
+      "allFiles": 689,
+      "activeRepositories": 14,
+      "activeFiles": 689,
       "publicExamples": [
         "GuillaumeRacine/defi-analytics-dashboard:src/integration/data_sources.py",
         "GuillaumeRacine/KAI_Ensembl3:skills/Agents/Tools/AgentFactory.ts",
@@ -2824,10 +2908,10 @@
       "id": "state-and-persistence",
       "title": "State and persistence",
       "definition": "Agent state, checkpoints, session stores, and persistence declarations.",
-      "allRepositories": 11,
-      "allFiles": 492,
-      "activeRepositories": 10,
-      "activeFiles": 490,
+      "allRepositories": 13,
+      "allFiles": 496,
+      "activeRepositories": 12,
+      "activeFiles": 494,
       "publicExamples": [
         "GuillaumeRacine/present-agent2:docs/archive/sessions/DOCUMENTATION_CLEANUP_SUMMARY.md",
         "GuillaumeRacine/present-agent2:docs/archive/sessions/IMPROVEMENTS_SUMMARY.md",
@@ -2867,9 +2951,9 @@
       "title": "Runtime and deployment definitions",
       "definition": "Containers, hosting, service, worker, and runtime deployment declarations.",
       "allRepositories": 34,
-      "allFiles": 181,
-      "activeRepositories": 28,
-      "activeFiles": 126,
+      "allFiles": 171,
+      "activeRepositories": 29,
+      "activeFiles": 117,
       "publicExamples": [
         "GuillaumeRacine/defi-analytics-dashboard:eth-chart/vercel.json",
         "GuillaumeRacine/roadie-music-collab:vercel.json",
@@ -2881,9 +2965,9 @@
       "title": "Schemas and contracts",
       "definition": "Typed schemas, protocols, event contracts, and structured input/output definitions.",
       "allRepositories": 18,
-      "allFiles": 142,
+      "allFiles": 654,
       "activeRepositories": 18,
-      "activeFiles": 142,
+      "activeFiles": 654,
       "publicExamples": [
         "GuillaumeRacine/defi-pool-dashboard:src/app/protocols/page.tsx",
         "GuillaumeRacine/Mila_Agent021:schemas/artifact.schema.json",
@@ -2894,10 +2978,10 @@
       "id": "templates-and-artifacts",
       "title": "Templates and artifacts",
       "definition": "Reusable agent templates, artifact specifications, and output-format definitions.",
-      "allRepositories": 26,
-      "allFiles": 961,
-      "activeRepositories": 24,
-      "activeFiles": 932,
+      "allRepositories": 27,
+      "allFiles": 924,
+      "activeRepositories": 25,
+      "activeFiles": 895,
       "publicExamples": [
         "GuillaumeRacine/KAI_Ensembl3:skills/Prompting/Templates/README.md",
         "GuillaumeRacine/Mila_Agent021:templates/decision_checkpoint.md",
