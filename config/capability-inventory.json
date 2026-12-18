@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-02T17:53:30-05:00",
+  "asOf": "2026-12-18T21:40:05.532Z",
   "scope": "Complete at the sanitized capability-group level. Private agent names, job names, personal schedules, and machine paths remain in their owning private inventories.",
   "inventories": [
     {
       "id": "codex-personal-skills",
       "title": "Codex personal skills",
       "runtime": "Codex",
-      "count": 84,
+      "count": 31,
       "detailLevel": "item",
       "state": "active and resolvable",
       "source": "Active personal Codex skill root",
@@ -34,6 +34,10 @@
           "Routing and duplicate audit"
         ],
         [
+          "clear-writing",
+          "House writing rules"
+        ],
+        [
           "corporations-canada-annual-return",
           "Federal annual-return operations"
         ],
@@ -54,226 +58,6 @@
           "Shopify application studio"
         ],
         [
-          "funding-credit-agent",
-          "Research, screen and prepare Canadian and Quebec founder-salary funding and R&D tax-credit claims with evidence"
-        ],
-        [
-          "gstack",
-          "Router for the gstack skill suite"
-        ],
-        [
-          "gstack-autoplan",
-          "Auto-review pipeline that runs the CEO, design, eng and DX review skills sequentially with auto-decisions"
-        ],
-        [
-          "gstack-benchmark",
-          "Performance regression detection using the browse daemon"
-        ],
-        [
-          "gstack-benchmark-models",
-          "Cross-model benchmark for gstack skills"
-        ],
-        [
-          "gstack-browse",
-          "Fast headless browser for QA testing and site dogfooding"
-        ],
-        [
-          "gstack-canary",
-          "Post-deploy canary monitoring"
-        ],
-        [
-          "gstack-careful",
-          "Safety guardrails for destructive commands"
-        ],
-        [
-          "gstack-claude",
-          "Claude Code CLI wrapper for non-Claude hosts - three modes"
-        ],
-        [
-          "gstack-context-restore",
-          "Restore working context saved earlier by /context-save"
-        ],
-        [
-          "gstack-context-save",
-          "Save working context"
-        ],
-        [
-          "gstack-cso",
-          "Chief Security Officer mode"
-        ],
-        [
-          "gstack-design-consultation",
-          "Design consultation: product understanding, landscape research and a proposed design system with previews"
-        ],
-        [
-          "gstack-design-html",
-          "Design finalization: generates production-quality Pretext-native HTML/CSS"
-        ],
-        [
-          "gstack-design-review",
-          "Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them"
-        ],
-        [
-          "gstack-design-shotgun",
-          "Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate"
-        ],
-        [
-          "gstack-devex-review",
-          "Live developer experience audit"
-        ],
-        [
-          "gstack-diagram",
-          "Turn an English description or Mermaid source into a diagram triplet: source, editable Excalidraw file, rendered image"
-        ],
-        [
-          "gstack-document-generate",
-          "Generate missing documentation from scratch for a feature, module, or entire project"
-        ],
-        [
-          "gstack-document-release",
-          "Post-ship documentation update"
-        ],
-        [
-          "gstack-freeze",
-          "Restrict file edits to a specific directory for the session"
-        ],
-        [
-          "gstack-guard",
-          "Full safety mode: destructive command warnings + directory-scoped edits"
-        ],
-        [
-          "gstack-health",
-          "Code quality dashboard"
-        ],
-        [
-          "gstack-investigate",
-          "Systematic debugging with root cause investigation"
-        ],
-        [
-          "gstack-ios-clean",
-          "Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app"
-        ],
-        [
-          "gstack-ios-design-review",
-          "Visual design audit for iOS apps on real hardware"
-        ],
-        [
-          "gstack-ios-fix",
-          "Autonomous iOS bug fixer"
-        ],
-        [
-          "gstack-ios-qa",
-          "Live-device iOS QA for SwiftUI apps"
-        ],
-        [
-          "gstack-ios-sync",
-          "Regenerate the iOS debug bridge against the latest upstream gstack templates"
-        ],
-        [
-          "gstack-land-and-deploy",
-          "Land and deploy workflow"
-        ],
-        [
-          "gstack-landing-report",
-          "Read-only queue dashboard for workspace-aware ship"
-        ],
-        [
-          "gstack-learn",
-          "Manage project learnings"
-        ],
-        [
-          "gstack-make-pdf",
-          "Turn any markdown file into a publication-quality PDF"
-        ],
-        [
-          "gstack-office-hours",
-          "YC Office Hours — two modes"
-        ],
-        [
-          "gstack-open-gstack-browser",
-          "Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in"
-        ],
-        [
-          "gstack-pair-agent",
-          "Pair a remote AI agent with your browser"
-        ],
-        [
-          "gstack-plan-ceo-review",
-          "CEO/founder-mode plan review"
-        ],
-        [
-          "gstack-plan-design-review",
-          "Designer's eye plan review — interactive, like CEO and Eng review"
-        ],
-        [
-          "gstack-plan-devex-review",
-          "Interactive developer experience plan review"
-        ],
-        [
-          "gstack-plan-eng-review",
-          "Eng manager-mode plan review"
-        ],
-        [
-          "gstack-plan-tune",
-          "Self-tuning question sensitivity + developer psychographic for gstack (v1: observational)"
-        ],
-        [
-          "gstack-qa",
-          "Systematically QA test a web application and fix bugs found"
-        ],
-        [
-          "gstack-qa-only",
-          "Report-only QA testing"
-        ],
-        [
-          "gstack-retro",
-          "Weekly engineering retrospective"
-        ],
-        [
-          "gstack-review",
-          "Pre-landing PR review"
-        ],
-        [
-          "gstack-scrape",
-          "Pull data from a web page"
-        ],
-        [
-          "gstack-setup-browser-cookies",
-          "Import cookies from your real Chromium browser into the headless browse session"
-        ],
-        [
-          "gstack-setup-deploy",
-          "Configure deployment settings for /land-and-deploy"
-        ],
-        [
-          "gstack-setup-gbrain",
-          "Set up gbrain for this coding agent: install the CLI, initialize a local PGLite or Supabase brain, register MCP, capture per-remote trust policy"
-        ],
-        [
-          "gstack-ship",
-          "Ship workflow: detect + merge base branch, run tests, review diff, bump VERSION, update CHANGELOG, commit, push, create PR"
-        ],
-        [
-          "gstack-skillify",
-          "Codify the most recent successful /scrape flow into a permanent browser-skill on disk"
-        ],
-        [
-          "gstack-spec",
-          "Turn vague intent into a precise, executable spec in five phases"
-        ],
-        [
-          "gstack-sync-gbrain",
-          "Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md"
-        ],
-        [
-          "gstack-unfreeze",
-          "Clear the freeze boundary set by /freeze, allowing edits to all directories again"
-        ],
-        [
-          "gstack-upgrade",
-          "Upgrade gstack to the latest version"
-        ],
-        [
           "guard",
           "Maximum-safety execution mode"
         ],
@@ -290,10 +74,6 @@
           "Issue-to-slice implementation routing"
         ],
         [
-          "marketing-engineering",
-          "Design, install, and operate reusable evidence-led marketing systems across software projects"
-        ],
-        [
           "merchant-research",
           "Turn a merchant or brand URL into an independently reviewed, evidence-backed agentic-commerce opportunity report"
         ],
@@ -308,6 +88,10 @@
         [
           "office-hours",
           "Adversarial product interrogation"
+        ],
+        [
+          "open-models",
+          "Model selection and worker tasks"
         ],
         [
           "pdf",
@@ -334,6 +118,10 @@
           "Conduct user research interviews and archive transcripts, consent and evidence-linked findings"
         ],
         [
+          "send-to-kindle",
+          "Kindle delivery"
+        ],
+        [
           "shopify-visual-gift-enrichment",
           "Evidence-backed commerce enrichment"
         ],
@@ -355,7 +143,7 @@
       "id": "codex-managed-plugins",
       "title": "Codex managed plugin installs",
       "runtime": "Codex",
-      "count": 23,
+      "count": 26,
       "detailLevel": "item",
       "state": "installed; capability activation is task-specific",
       "source": "Managed Codex plugin cache",
@@ -414,6 +202,10 @@
           "Connected product-building workflows"
         ],
         [
+          "Notion",
+          "Notion workspace tools"
+        ],
+        [
           "OpenAI Templates",
           "Managed artifact templates"
         ],
@@ -446,8 +238,16 @@
           "Application, AI, deployment, and platform workflows"
         ],
         [
-          "Visualize",
+          "Video Tool",
+          "Video analysis"
+        ],
+        [
+          "Visualize (bundled)",
           "Interactive visualizations"
+        ],
+        [
+          "Visualize (curated)",
+          "Visualization tools"
         ],
         [
           "Work Pets",
@@ -539,7 +339,7 @@
       "id": "claude-commands",
       "title": "Claude slash commands",
       "runtime": "Claude Code",
-      "count": 150,
+      "count": 151,
       "detailLevel": "grouped-private",
       "state": "active private catalog",
       "source": "Active Claude command tree",
@@ -579,7 +379,7 @@
       "id": "claude-skills",
       "title": "Claude standalone skills",
       "runtime": "Claude Code",
-      "count": 89,
+      "count": 38,
       "detailLevel": "item",
       "state": "active",
       "source": "Active Claude standalone skill root",
@@ -594,10 +394,6 @@
           "Prompt design"
         ],
         [
-          "_gstack-command",
-          "Router for the gstack skill suite"
-        ],
-        [
           "agent-coordination",
           "Share active-outcome context, read peer updates, request specific blocker help, acknowledge tested help and retain provisional lessons"
         ],
@@ -606,84 +402,12 @@
           "Annual synthesis"
         ],
         [
-          "autoplan",
-          "Auto-review pipeline that runs the CEO, design, eng and DX review skills sequentially with auto-decisions"
-        ],
-        [
-          "benchmark",
-          "Performance regression detection using the browse daemon"
-        ],
-        [
-          "benchmark-models",
-          "Cross-model benchmark for gstack skills"
-        ],
-        [
-          "browse",
-          "Fast headless browser for QA testing and site dogfooding"
-        ],
-        [
           "call",
           "Bounded calling workflow"
         ],
         [
-          "canary",
-          "Post-deploy canary monitoring"
-        ],
-        [
-          "careful",
-          "Safety guardrails for destructive commands"
-        ],
-        [
-          "codex",
-          "OpenAI Codex CLI wrapper — three modes"
-        ],
-        [
-          "connect-chrome",
-          "Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in"
-        ],
-        [
-          "context-restore",
-          "Restore working context saved earlier by /context-save"
-        ],
-        [
-          "context-save",
-          "Save working context"
-        ],
-        [
-          "cso",
-          "Chief Security Officer mode"
-        ],
-        [
-          "design-consultation",
-          "Design consultation: product understanding, landscape research and a proposed design system with previews"
-        ],
-        [
-          "design-html",
-          "Design finalization: generates production-quality Pretext-native HTML/CSS"
-        ],
-        [
-          "design-review",
-          "Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them"
-        ],
-        [
-          "design-shotgun",
-          "Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate"
-        ],
-        [
-          "devex-review",
-          "Live developer experience audit"
-        ],
-        [
-          "diagram",
-          "Turn an English description or Mermaid source into a diagram triplet: source, editable Excalidraw file, rendered image"
-        ],
-        [
-          "document-generate",
-          "Generate missing documentation from scratch for a feature, module, or entire project"
-        ],
-        [
-          "document-release",
-          "Post-ship documentation update"
+          "clear-writing",
+          "House writing rules"
         ],
         [
           "firecrawl",
@@ -746,28 +470,12 @@
           "Web search"
         ],
         [
-          "freeze",
-          "Restrict file edits to a specific directory for the session"
-        ],
-        [
           "github-projects",
           "GitHub project operations"
         ],
         [
           "gstack",
           "Router for the gstack skill suite"
-        ],
-        [
-          "gstack-upgrade",
-          "Upgrade gstack to the latest version"
-        ],
-        [
-          "guard",
-          "Full safety mode: destructive command warnings + directory-scoped edits"
-        ],
-        [
-          "health",
-          "Code quality dashboard"
         ],
         [
           "ideal-state",
@@ -782,48 +490,12 @@
           "Find and screen research interviewees for an active study and track sampling gaps"
         ],
         [
-          "investigate",
-          "Systematic debugging with root cause investigation"
+          "iphone-cleanup",
+          "iPhone storage cleanup"
         ],
         [
-          "ios-clean",
-          "Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app"
-        ],
-        [
-          "ios-design-review",
-          "Visual design audit for iOS apps on real hardware"
-        ],
-        [
-          "ios-fix",
-          "Autonomous iOS bug fixer"
-        ],
-        [
-          "ios-qa",
-          "Live-device iOS QA for SwiftUI apps"
-        ],
-        [
-          "ios-sync",
-          "Regenerate the iOS debug bridge against the latest upstream gstack templates"
-        ],
-        [
-          "land-and-deploy",
-          "Land and deploy workflow"
-        ],
-        [
-          "landing-report",
-          "Read-only queue dashboard for workspace-aware ship"
-        ],
-        [
-          "learn",
-          "Manage project learnings"
-        ],
-        [
-          "make-pdf",
-          "Turn any markdown file into a publication-quality PDF"
-        ],
-        [
-          "marketing-engineering",
-          "Design, install, and operate reusable evidence-led marketing systems across software projects"
+          "loom",
+          "Loom recordings"
         ],
         [
           "monthly-review",
@@ -838,48 +510,12 @@
           "Human writing edit pass"
         ],
         [
-          "office-hours",
-          "YC Office Hours — two modes"
-        ],
-        [
-          "open-gstack-browser",
-          "Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in"
-        ],
-        [
-          "pair-agent",
-          "Pair a remote AI agent with your browser"
-        ],
-        [
-          "plan-ceo-review",
-          "CEO/founder-mode plan review"
-        ],
-        [
-          "plan-design-review",
-          "Designer's eye plan review — interactive, like CEO and Eng review"
-        ],
-        [
-          "plan-devex-review",
-          "Interactive developer experience plan review"
-        ],
-        [
-          "plan-eng-review",
-          "Eng manager-mode plan review"
-        ],
-        [
-          "plan-tune",
-          "Self-tuning question sensitivity + developer psychographic for gstack (v1: observational)"
+          "open-models",
+          "Model selection and worker tasks"
         ],
         [
           "public-writing",
           "Standard for any public text under Gui’s name or brands: positions, voice, approved stories, delivery checks"
-        ],
-        [
-          "qa",
-          "Systematically QA test a web application and fix bugs found"
-        ],
-        [
-          "qa-only",
-          "Report-only QA testing"
         ],
         [
           "quarterly-review",
@@ -890,48 +526,8 @@
           "Conduct user research interviews and archive transcripts, consent and evidence-linked findings"
         ],
         [
-          "retro",
-          "Weekly engineering retrospective"
-        ],
-        [
-          "review",
-          "Pre-landing PR review"
-        ],
-        [
-          "scrape",
-          "Pull data from a web page"
-        ],
-        [
-          "setup-browser-cookies",
-          "Import cookies from your real Chromium browser into the headless browse session"
-        ],
-        [
-          "setup-deploy",
-          "Configure deployment settings for /land-and-deploy"
-        ],
-        [
-          "setup-gbrain",
-          "Set up gbrain for this coding agent: install the CLI, initialize a local PGLite or Supabase brain, register MCP, capture per-remote trust policy"
-        ],
-        [
-          "ship",
-          "Ship workflow: detect + merge base branch, run tests, review diff, bump VERSION, update CHANGELOG, commit, push, create PR"
-        ],
-        [
-          "skillify",
-          "Codify the most recent successful /scrape flow into a permanent browser-skill on disk"
-        ],
-        [
-          "spec",
-          "Turn vague intent into a precise, executable spec in five phases"
-        ],
-        [
-          "sync-gbrain",
-          "Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md"
-        ],
-        [
-          "unfreeze",
-          "Clear the freeze boundary set by /freeze, allowing edits to all directories again"
+          "send-to-kindle",
+          "Kindle delivery"
         ],
         [
           "video-use",
@@ -1015,7 +611,7 @@
       "id": "hermes-profiles",
       "title": "Hermes profiles",
       "runtime": "Hermes",
-      "count": 7,
+      "count": 8,
       "detailLevel": "item",
       "state": "active",
       "source": "Private Hermes profile root",
@@ -1046,6 +642,10 @@
           "Research workflows"
         ],
         [
+          "Additional profile",
+          "Private profile directory"
+        ],
+        [
           "tao",
           "Publishing and lead workflows"
         ]
@@ -1055,9 +655,9 @@
       "id": "hermes-jobs",
       "title": "Hermes scheduled jobs",
       "runtime": "Hermes",
-      "count": 93,
+      "count": 130,
       "detailLevel": "grouped-private",
-      "state": "38 enabled; 55 paused",
+      "state": "68 enabled and 62 paused",
       "source": "Private Hermes cron registry",
       "countingRule": "Every job object in the active jobs registry; enabled and paused are partitioned by the enabled Boolean.",
       "items": [
@@ -1091,15 +691,15 @@
       "id": "hermes-skills",
       "title": "Hermes active skills",
       "runtime": "Hermes",
-      "count": 118,
+      "count": 120,
       "detailLevel": "grouped-private",
-      "state": "active skill root; the rule counts 118 manifests including the archive folder and skips 55 symlinked gstack skills",
+      "state": "Includes archived manifests. The count excludes linked directories.",
       "source": "Active Hermes skill root",
       "countingRule": "SKILL.md files recursively under the active user skill root; runtime source, optional packs, and vendored dependencies are excluded.",
       "items": [
         [
           "Archived under the skill root (.archive)",
-          "53 skills, retired but still counted by the rule"
+          "59 skills, retired but still counted by the rule"
         ],
         [
           "Apple",
@@ -1110,12 +710,16 @@
           "1 skill"
         ],
         [
+          "Computer use",
+          "1 skill"
+        ],
+        [
           "Creative",
           "1 skill"
         ],
         [
           "DevOps",
-          "4 skills"
+          "3 skills"
         ],
         [
           "Email",
@@ -1123,7 +727,7 @@
         ],
         [
           "GitHub",
-          "3 skills"
+          "2 skills"
         ],
         [
           "Investing",
@@ -1139,23 +743,19 @@
         ],
         [
           "Productivity and operations",
-          "33 skills"
+          "35 skills"
         ],
         [
           "Research",
           "4 skills"
         ],
         [
-          "Social media",
+          "Retrospectives",
           "1 skill"
         ],
         [
           "Software development",
-          "6 skills"
-        ],
-        [
-          "Uncategorized top-level",
-          "2 skills"
+          "3 skills"
         ]
       ]
     },
@@ -1165,13 +765,13 @@
       "runtime": "Gemini, Grok, OpenClaw, and OpenCode",
       "count": 19,
       "detailLevel": "grouped",
-      "state": "companions installed; compatibility runtimes absent",
+      "state": "OpenCode installed, OpenClaw absent",
       "source": "Active companion configuration and compatibility roots",
       "countingRule": "Configured MCP and command entries for installed companions, plus skill manifests in the inactive OpenClaw compatibility root.",
       "items": [
         [
           "Gemini CLI",
-          "One shared Firecrawl MCP; no local skill manifests"
+          "One shared Firecrawl MCP and one local skill manifest"
         ],
         [
           "Grok CLI",
@@ -1183,7 +783,7 @@
         ],
         [
           "OpenCode compatibility",
-          "Configuration assets; runtime absent"
+          "CLI installed"
         ]
       ]
     }

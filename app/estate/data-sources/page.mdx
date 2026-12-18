@@ -1,54 +1,54 @@
 # Data Sources & Integrations
 
-> Snapshot: **November 2, 2026 at 6:08 p.m.**. This page distinguishes canonical data ownership from references found in repository declarations.
+> Snapshot: **December 18, 2026 at 4:40 p.m.**. This page distinguishes canonical data ownership from references found in repository declarations.
 
 ## Canonical source surfaces
 
 | Source | Role | Audit state | Evidence boundary |
 |---|---|---|---|
-| GitHub | Code and shipped documentation | live-scanned | 168 accessible repositories across 4 owners or organizations; 160 trees scanned |
+| GitHub | Code and shipped documentation | live-scanned | 174 accessible repositories across 4 owners or organizations; 166 trees scanned |
 | Context control plane | Automation registry and evidence | live-local | Generated inventory, contracts, and fleet evidence |
 | Knowledge vault | Curated context and durable knowledge | live-local | Private Git-backed vault; content remains private |
-| Hermes state | Profiles, schedules, skills, and delivery state | live-local | 93 jobs; 38 enabled; 55 paused |
+| Hermes state | Profiles, schedules, skills, and delivery state | live-local | 130 jobs; 68 enabled; 62 paused |
 | Google Drive | Default file and data store | policy-declared · not live-listed | Connector/API or web is authoritative; Drive Desktop and rclone are unavailable on this host |
-| iCloud | Apple-native data | host-visible | 20 top-level host-visible directories; content not enumerated |
+| iCloud | Apple-native data | unavailable | Directory listing timed out on the audit host. No content was inspected. |
 | 1Password | Credentials | policy-declared · intentionally not enumerated | Only references and access contracts may be documented |
 | External SSD | Cold backup and archive | mounted · excluded from active scan | Not an agent-runtime or repository dependency; cold copies only under the File and Folder Standard |
 | Vercel | Documentation deployment | not verified for this snapshot | Production verification is performed after deployment and recorded in GitHub against the commit and deployment |
 
 ## Integration fingerprints across active repositories
 
-The scanner inspected 738 selected README, package, environment-example, architecture, and integration files. Counts show how many active repositories reference each integration class.
+The scanner inspected 775 selected README, package, environment-example, architecture, and integration files. Counts show how many active repositories reference each integration class.
 
 | Integration class | Active repository references |
 |---|---:|
-| anthropic | 86 |
-| github | 85 |
-| vercel | 45 |
-| google-services | 37 |
+| anthropic | 92 |
+| github | 90 |
+| vercel | 51 |
+| google-services | 42 |
+| shopify | 38 |
 | openai | 36 |
-| shopify | 35 |
-| slack | 23 |
-| 1password | 21 |
-| notion | 20 |
+| slack | 29 |
+| 1password | 25 |
+| notion | 23 |
+| sqlite | 23 |
 | postgres | 20 |
-| sqlite | 20 |
-| x-twitter | 16 |
-| substack | 14 |
-| resend | 12 |
-| stripe | 10 |
-| telegram | 10 |
-| firecrawl | 9 |
-| gemini | 9 |
+| x-twitter | 17 |
+| substack | 15 |
+| resend | 13 |
+| stripe | 12 |
+| gemini | 11 |
+| telegram | 11 |
+| firecrawl | 10 |
+| dropbox | 9 |
 | ghost | 9 |
-| dropbox | 8 |
-| spotify | 7 |
+| spotify | 8 |
 | supabase | 7 |
 | monarch | 6 |
 | sentry | 6 |
 | clerk | 4 |
+| discord | 4 |
 | mongodb | 4 |
-| discord | 3 |
 | redis-upstash | 3 |
 
 A reference is a discovery signal, not proof that credentials exist, data is fresh, or the integration is healthy. Operational status remains with the owning repository, provider, or control-plane evidence.

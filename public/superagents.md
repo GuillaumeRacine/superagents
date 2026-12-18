@@ -4,7 +4,7 @@
 
 - Canonical site: https://superagents-docs.vercel.app
 - Source: https://github.com/GuillaumeRacine/superagents
-- Registry snapshot: 2026-11-02T17:53:30-05:00
+- Registry snapshot: 2026-12-18T21:40:05.532Z
 - Pages included: 58
 
 This file is generated. Edit the owning page in `app/`, then run `npm run docs:generate`.
@@ -856,7 +856,7 @@ Source page: [Estate Coverage](https://superagents-docs.vercel.app/estate)
 
 # Estate Coverage
 
-> Generated from `config/estate-coverage.json`. The GitHub estate scan ran **November 2, 2026 at 6:08 p.m.**.
+> Generated from `config/estate-coverage.json`. The GitHub estate scan ran **December 18, 2026 at 4:40 p.m.**.
 
 **Scope:** All repositories accessible to the authenticated GitHub account through ownership, organization membership, or collaboration were scanned by tree and selected documentation/configuration surfaces. Results published here are sanitized; private names, private content, and credentials were not copied.
 
@@ -864,15 +864,15 @@ This section answers four separate questions without conflating them: what exist
 
 | Coverage dimension | Count |
 |---|---:|
-| Accessible GitHub repositories | 168 |
+| Accessible GitHub repositories | 174 |
 | Owners and organizations represented | 4 |
-| Active repositories | 136 |
-| Archived repositories | 32 |
-| Non-empty repository trees scanned | 160 |
+| Active repositories | 143 |
+| Archived repositories | 31 |
+| Non-empty repository trees scanned | 166 |
 | Empty repositories | 8 |
 | Repository scan failures | 0 |
-| Declaration files selected | 738 |
-| Declaration files inspected | 738 |
+| Declaration files selected | 775 |
+| Declaration files inspected | 775 |
 | Declaration file read failures | 0 |
 | Agentic component classes | 22 |
 | Declared operating devices | 3 |
@@ -887,7 +887,7 @@ This section answers four separate questions without conflating them: what exist
 
 ## What “complete” means here
 
-- **Repository-complete:** all 168 repositories accessible through ownership, organization membership, or collaboration were enumerated; 160 non-empty trees were scanned and 8 repositories were empty.
+- **Repository-complete:** all 174 repositories accessible through ownership, organization membership, or collaboration were enumerated; 166 non-empty trees were scanned and 8 repositories were empty.
 - **Current-tree sanitized:** private names, private content, credentials, customer records, messages, and financial data were not copied into the current published tree. Legacy Git history predates these controls and is tracked as a hardening gap.
 - **Device-honest:** only the main Mac mini is directly verified. The other declared devices remain visible as coverage gaps until the same audit runs there.
 - **Evidence-aware:** a file or service reference proves discoverability, not correctness, authorization, freshness, or documentation quality.
@@ -904,34 +904,34 @@ Source page: [Agentic Components](https://superagents-docs.vercel.app/estate/com
 
 # Agentic Components
 
-> Snapshot: **November 2, 2026 at 6:08 p.m.**. Generated from high-confidence agentic repositories; candidate path categories intentionally overlap.
+> Snapshot: **December 18, 2026 at 4:40 p.m.**. Generated from high-confidence agentic repositories; candidate path categories intentionally overlap.
 
 This taxonomy lists every class of repository-discoverable agentic component the scanner recognizes. It covers declarative policy, executable capabilities, control-plane wiring, context, orchestration, scheduled work, integrations, and verification evidence.
 
 | Component class | What belongs here | Agentic repos | Candidate files | Active repos | Active candidate files | Public evidence samples |
 |---|---|---:|---:|---:|---:|---|
-| Agent instruction layers | Repository or directory policy files consumed by agent runtimes. | 78 | 131 | 69 | 113 | `GuillaumeRacine/limitless_MVP:CLAUDE.md`<br />`GuillaumeRacine/ensemble_prototypes:CLAUDE.md`<br />`GuillaumeRacine/DN_Model:AGENTS.md` |
-| Agent and subagent definitions | Named agent, subagent, coach, or specialist definition files. | 27 | 328 | 25 | 285 | `GuillaumeRacine/ensemble_prototypes:.claude/agents/idea.md`<br />`GuillaumeRacine/ensemble_prototypes:.claude/agents/launch.md`<br />`GuillaumeRacine/ensemble_prototypes:.claude/agents/research.md` |
-| Skill manifests | SKILL.md packages and repository-owned skill definitions. | 20 | 801 | 19 | 800 | `GuillaumeRacine/KAI_Ensembl3:skills/Agents/SKILL.md`<br />`GuillaumeRacine/KAI_Ensembl3:skills/Browser/SKILL.md`<br />`GuillaumeRacine/KAI_Ensembl3:skills/CORE/SKILL.md` |
-| Commands and slash actions | Reusable command definitions exposed to an agent runtime. | 13 | 224 | 12 | 215 | `GuillaumeRacine/present-agent2:.claude/commands/README.md`<br />`GuillaumeRacine/present-agent2:.claude/commands/build.md`<br />`GuillaumeRacine/present-agent2:.claude/commands/docs.md` |
-| Prompt definitions | Repository-owned prompt templates, system prompts, and prompt packs. | 10 | 56 | 10 | 56 | `GuillaumeRacine/hermes-agent:optional-skills/creative/baoyu-article-illustrator/prompts/system.md` |
-| MCP definitions | MCP server, client, tool, and configuration definitions. | 13 | 102 | 13 | 102 | `GuillaumeRacine/Tao-promotion:mcp-server/README.md`<br />`GuillaumeRacine/Tao-promotion:mcp-server/package-lock.json`<br />`GuillaumeRacine/Tao-promotion:mcp-server/package.json` |
+| Agent instruction layers | Repository or directory policy files consumed by agent runtimes. | 83 | 142 | 75 | 126 | `GuillaumeRacine/limitless_MVP:CLAUDE.md`<br />`GuillaumeRacine/ensemble_prototypes:CLAUDE.md`<br />`GuillaumeRacine/DN_Model:AGENTS.md` |
+| Agent and subagent definitions | Named agent, subagent, coach, or specialist definition files. | 28 | 350 | 26 | 307 | `GuillaumeRacine/ensemble_prototypes:.claude/agents/idea.md`<br />`GuillaumeRacine/ensemble_prototypes:.claude/agents/launch.md`<br />`GuillaumeRacine/ensemble_prototypes:.claude/agents/research.md` |
+| Skill manifests | SKILL.md packages and repository-owned skill definitions. | 23 | 796 | 23 | 796 | `GuillaumeRacine/KAI_Ensembl3:skills/Agents/SKILL.md`<br />`GuillaumeRacine/KAI_Ensembl3:skills/Browser/SKILL.md`<br />`GuillaumeRacine/KAI_Ensembl3:skills/CORE/SKILL.md` |
+| Commands and slash actions | Reusable command definitions exposed to an agent runtime. | 14 | 226 | 13 | 217 | `GuillaumeRacine/present-agent2:.claude/commands/README.md`<br />`GuillaumeRacine/present-agent2:.claude/commands/build.md`<br />`GuillaumeRacine/present-agent2:.claude/commands/docs.md` |
+| Prompt definitions | Repository-owned prompt templates, system prompts, and prompt packs. | 10 | 57 | 10 | 57 | `GuillaumeRacine/hermes-agent:optional-skills/creative/baoyu-article-illustrator/prompts/system.md` |
+| MCP definitions | MCP server, client, tool, and configuration definitions. | 13 | 107 | 13 | 107 | `GuillaumeRacine/Tao-promotion:mcp-server/README.md`<br />`GuillaumeRacine/Tao-promotion:mcp-server/package-lock.json`<br />`GuillaumeRacine/Tao-promotion:mcp-server/package.json` |
 | Plugin manifests | Agent-runtime plugin descriptors and repository-owned plugin packages. | 8 | 107 | 8 | 107 | `GuillaumeRacine/ralph-claud-code:.claude-plugin/plugin.json`<br />`GuillaumeRacine/hermes-agent:plugins/browser/browser_use/plugin.yaml`<br />`GuillaumeRacine/hermes-agent:plugins/browser/browserbase/plugin.yaml` |
 | Hooks and policy rules | Lifecycle hooks, guards, routing rules, and runtime policy modules. | 4 | 11 | 2 | 9 | `GuillaumeRacine/present-agent2:.claude/hooks/user-prompt-submit.sh` |
-| Automations and schedules | GitHub workflows, cron definitions, automations, and scheduled job declarations. | 31 | 178 | 30 | 176 | `GuillaumeRacine/DN_Model:.github/workflows/ci.yml`<br />`GuillaumeRacine/defi-pool-dashboard:jobs/README.md`<br />`GuillaumeRacine/defi-pool-dashboard:jobs/package-lock.json` |
-| Profiles and personas | Runtime profiles, personas, souls, and role definitions. | 8 | 2,236 | 7 | 2,235 | `GuillaumeRacine/present-agent2:src/test/personas/test-personas.ts`<br />`GuillaumeRacine/hermes-agent:apps/desktop/src/app/profiles/create-profile-dialog.tsx`<br />`GuillaumeRacine/hermes-agent:apps/desktop/src/app/profiles/delete-profile-dialog.tsx` |
-| Context and memory assets | Curated context, memory, knowledge, and retrieval declarations used by agents. | 17 | 1,325 | 14 | 1,322 | `GuillaumeRacine/emailLLM2:app/api/ai/context/route.ts`<br />`GuillaumeRacine/crypto-web-monitor:Present-Agent/src/web/components/memory/MemoryDrawer.tsx`<br />`GuillaumeRacine/gmail-llm:app/api/ai/context/route.ts` |
-| Orchestration graphs and pipelines | Multi-step agent graphs, pipelines, and workflow orchestration definitions. | 33 | 492 | 31 | 487 | `GuillaumeRacine/DN_Model:.github/workflows/ci.yml`<br />`GuillaumeRacine/Transcripts_Automated:.github/workflows/backfill.yml`<br />`GuillaumeRacine/Transcripts_Automated:.github/workflows/schedule.yml` |
-| Evaluation, observability, and proof | Evals, evidence contracts, proof bundles, audits, and agent observability assets. | 19 | 869 | 19 | 869 | `GuillaumeRacine/hermes-agent:docs/observability/README.md`<br />`GuillaumeRacine/hermes-agent:plugins/observability/langfuse/README.md`<br />`GuillaumeRacine/hermes-agent:plugins/observability/langfuse/__init__.py` |
-| Tools and connectors | Repository-owned tools, connectors, integrations, and callable capability definitions. | 11 | 660 | 11 | 660 | `GuillaumeRacine/defi-analytics-dashboard:src/integration/data_sources.py`<br />`GuillaumeRacine/KAI_Ensembl3:skills/Agents/Tools/AgentFactory.ts`<br />`GuillaumeRacine/KAI_Ensembl3:skills/Agents/Tools/BarRaiser.ts` |
+| Automations and schedules | GitHub workflows, cron definitions, automations, and scheduled job declarations. | 32 | 193 | 31 | 191 | `GuillaumeRacine/DN_Model:.github/workflows/ci.yml`<br />`GuillaumeRacine/defi-pool-dashboard:jobs/README.md`<br />`GuillaumeRacine/defi-pool-dashboard:jobs/package-lock.json` |
+| Profiles and personas | Runtime profiles, personas, souls, and role definitions. | 9 | 2,237 | 8 | 2,236 | `GuillaumeRacine/present-agent2:src/test/personas/test-personas.ts`<br />`GuillaumeRacine/hermes-agent:apps/desktop/src/app/profiles/create-profile-dialog.tsx`<br />`GuillaumeRacine/hermes-agent:apps/desktop/src/app/profiles/delete-profile-dialog.tsx` |
+| Context and memory assets | Curated context, memory, knowledge, and retrieval declarations used by agents. | 17 | 1,465 | 14 | 1,462 | `GuillaumeRacine/emailLLM2:app/api/ai/context/route.ts`<br />`GuillaumeRacine/crypto-web-monitor:Present-Agent/src/web/components/memory/MemoryDrawer.tsx`<br />`GuillaumeRacine/gmail-llm:app/api/ai/context/route.ts` |
+| Orchestration graphs and pipelines | Multi-step agent graphs, pipelines, and workflow orchestration definitions. | 35 | 506 | 33 | 501 | `GuillaumeRacine/DN_Model:.github/workflows/ci.yml`<br />`GuillaumeRacine/Transcripts_Automated:.github/workflows/backfill.yml`<br />`GuillaumeRacine/Transcripts_Automated:.github/workflows/schedule.yml` |
+| Evaluation, observability, and proof | Evals, evidence contracts, proof bundles, audits, and agent observability assets. | 21 | 1,243 | 21 | 1,243 | `GuillaumeRacine/hermes-agent:docs/observability/README.md`<br />`GuillaumeRacine/hermes-agent:plugins/observability/langfuse/README.md`<br />`GuillaumeRacine/hermes-agent:plugins/observability/langfuse/__init__.py` |
+| Tools and connectors | Repository-owned tools, connectors, integrations, and callable capability definitions. | 14 | 689 | 14 | 689 | `GuillaumeRacine/defi-analytics-dashboard:src/integration/data_sources.py`<br />`GuillaumeRacine/KAI_Ensembl3:skills/Agents/Tools/AgentFactory.ts`<br />`GuillaumeRacine/KAI_Ensembl3:skills/Agents/Tools/BarRaiser.ts` |
 | Models, providers, and routing | Model catalogs, provider adapters, routing policies, and fallback declarations. | 6 | 89 | 6 | 89 | `GuillaumeRacine/hermes-agent:apps/desktop/src/components/assistant-ui/embeds/providers/detect.test.ts`<br />`GuillaumeRacine/hermes-agent:apps/desktop/src/components/assistant-ui/embeds/providers/index.ts`<br />`GuillaumeRacine/hermes-agent:apps/desktop/src/components/assistant-ui/embeds/providers/instagram.ts` |
 | Retrieval and indexes | Retrieval pipelines, vector/index definitions, embeddings, and search assets. | 6 | 33 | 5 | 32 | `GuillaumeRacine/tao-substack-daily-notes:src/retrieval/vector_db.py`<br />`GuillaumeRacine/MILA-Social-Graph:scripts/search/chat_agent.py`<br />`GuillaumeRacine/MILA-Social-Graph:scripts/search/chat_cli.py` |
-| State and persistence | Agent state, checkpoints, session stores, and persistence declarations. | 11 | 492 | 10 | 490 | `GuillaumeRacine/present-agent2:docs/archive/sessions/DOCUMENTATION_CLEANUP_SUMMARY.md`<br />`GuillaumeRacine/present-agent2:docs/archive/sessions/IMPROVEMENTS_SUMMARY.md`<br />`GuillaumeRacine/hermes-agent:apps/desktop/src/app/session/hooks/use-context-suggestions.ts` |
+| State and persistence | Agent state, checkpoints, session stores, and persistence declarations. | 13 | 496 | 12 | 494 | `GuillaumeRacine/present-agent2:docs/archive/sessions/DOCUMENTATION_CLEANUP_SUMMARY.md`<br />`GuillaumeRacine/present-agent2:docs/archive/sessions/IMPROVEMENTS_SUMMARY.md`<br />`GuillaumeRacine/hermes-agent:apps/desktop/src/app/session/hooks/use-context-suggestions.ts` |
 | Interfaces and delivery channels | Agent-facing applications, channel adapters, transports, and delivery surfaces. | 7 | 62 | 6 | 57 | `GuillaumeRacine/crypto-web-monitor:Present-Agent/src/server/adapters/fivedb/catalog.postgres.ts`<br />`GuillaumeRacine/crypto-web-monitor:Present-Agent/src/server/adapters/fivedb/events.redpanda.ts`<br />`GuillaumeRacine/crypto-web-monitor:Present-Agent/src/server/adapters/fivedb/graph.neo4j.ts` |
 | Permissions and security contracts | Authentication, authorization, permission, secret-reference, and safety contracts. | 21 | 116 | 16 | 99 | `GuillaumeRacine/roadie-music-collab:src/app/api/auth/logout/route.ts`<br />`GuillaumeRacine/roadie-music-collab:src/app/api/dropbox/auth/route.ts`<br />`GuillaumeRacine/emailLLM2:app/api/auth/callback/route.ts` |
-| Runtime and deployment definitions | Containers, hosting, service, worker, and runtime deployment declarations. | 34 | 181 | 28 | 126 | `GuillaumeRacine/defi-analytics-dashboard:eth-chart/vercel.json`<br />`GuillaumeRacine/roadie-music-collab:vercel.json`<br />`GuillaumeRacine/defi-pool-dashboard:vercel.json` |
-| Schemas and contracts | Typed schemas, protocols, event contracts, and structured input/output definitions. | 18 | 142 | 18 | 142 | `GuillaumeRacine/defi-pool-dashboard:src/app/protocols/page.tsx`<br />`GuillaumeRacine/Mila_Agent021:schemas/artifact.schema.json`<br />`GuillaumeRacine/Mila_Agent021:schemas/assumption.schema.json` |
-| Templates and artifacts | Reusable agent templates, artifact specifications, and output-format definitions. | 26 | 961 | 24 | 932 | `GuillaumeRacine/KAI_Ensembl3:skills/Prompting/Templates/README.md`<br />`GuillaumeRacine/Mila_Agent021:templates/decision_checkpoint.md`<br />`GuillaumeRacine/Mila_Agent021:templates/experiment_card.md` |
+| Runtime and deployment definitions | Containers, hosting, service, worker, and runtime deployment declarations. | 34 | 171 | 29 | 117 | `GuillaumeRacine/defi-analytics-dashboard:eth-chart/vercel.json`<br />`GuillaumeRacine/roadie-music-collab:vercel.json`<br />`GuillaumeRacine/defi-pool-dashboard:vercel.json` |
+| Schemas and contracts | Typed schemas, protocols, event contracts, and structured input/output definitions. | 18 | 654 | 18 | 654 | `GuillaumeRacine/defi-pool-dashboard:src/app/protocols/page.tsx`<br />`GuillaumeRacine/Mila_Agent021:schemas/artifact.schema.json`<br />`GuillaumeRacine/Mila_Agent021:schemas/assumption.schema.json` |
+| Templates and artifacts | Reusable agent templates, artifact specifications, and output-format definitions. | 27 | 924 | 25 | 895 | `GuillaumeRacine/KAI_Ensembl3:skills/Prompting/Templates/README.md`<br />`GuillaumeRacine/Mila_Agent021:templates/decision_checkpoint.md`<br />`GuillaumeRacine/Mila_Agent021:templates/experiment_card.md` |
 
 ## How to read the inventory
 
@@ -956,55 +956,55 @@ Source page: [Data Sources & Integrations](https://superagents-docs.vercel.app/e
 
 # Data Sources & Integrations
 
-> Snapshot: **November 2, 2026 at 6:08 p.m.**. This page distinguishes canonical data ownership from references found in repository declarations.
+> Snapshot: **December 18, 2026 at 4:40 p.m.**. This page distinguishes canonical data ownership from references found in repository declarations.
 
 ## Canonical source surfaces
 
 | Source | Role | Audit state | Evidence boundary |
 |---|---|---|---|
-| GitHub | Code and shipped documentation | live-scanned | 168 accessible repositories across 4 owners or organizations; 160 trees scanned |
+| GitHub | Code and shipped documentation | live-scanned | 174 accessible repositories across 4 owners or organizations; 166 trees scanned |
 | Context control plane | Automation registry and evidence | live-local | Generated inventory, contracts, and fleet evidence |
 | Knowledge vault | Curated context and durable knowledge | live-local | Private Git-backed vault; content remains private |
-| Hermes state | Profiles, schedules, skills, and delivery state | live-local | 93 jobs; 38 enabled; 55 paused |
+| Hermes state | Profiles, schedules, skills, and delivery state | live-local | 130 jobs; 68 enabled; 62 paused |
 | Google Drive | Default file and data store | policy-declared · not live-listed | Connector/API or web is authoritative; Drive Desktop and rclone are unavailable on this host |
-| iCloud | Apple-native data | host-visible | 20 top-level host-visible directories; content not enumerated |
+| iCloud | Apple-native data | unavailable | Directory listing timed out on the audit host. No content was inspected. |
 | 1Password | Credentials | policy-declared · intentionally not enumerated | Only references and access contracts may be documented |
 | External SSD | Cold backup and archive | mounted · excluded from active scan | Not an agent-runtime or repository dependency; cold copies only under the File and Folder Standard |
 | Vercel | Documentation deployment | not verified for this snapshot | Production verification is performed after deployment and recorded in GitHub against the commit and deployment |
 
 ## Integration fingerprints across active repositories
 
-The scanner inspected 738 selected README, package, environment-example, architecture, and integration files. Counts show how many active repositories reference each integration class.
+The scanner inspected 775 selected README, package, environment-example, architecture, and integration files. Counts show how many active repositories reference each integration class.
 
 | Integration class | Active repository references |
 |---|---:|
-| anthropic | 86 |
-| github | 85 |
-| vercel | 45 |
-| google-services | 37 |
+| anthropic | 92 |
+| github | 90 |
+| vercel | 51 |
+| google-services | 42 |
+| shopify | 38 |
 | openai | 36 |
-| shopify | 35 |
-| slack | 23 |
-| 1password | 21 |
-| notion | 20 |
+| slack | 29 |
+| 1password | 25 |
+| notion | 23 |
+| sqlite | 23 |
 | postgres | 20 |
-| sqlite | 20 |
-| x-twitter | 16 |
-| substack | 14 |
-| resend | 12 |
-| stripe | 10 |
-| telegram | 10 |
-| firecrawl | 9 |
-| gemini | 9 |
+| x-twitter | 17 |
+| substack | 15 |
+| resend | 13 |
+| stripe | 12 |
+| gemini | 11 |
+| telegram | 11 |
+| firecrawl | 10 |
+| dropbox | 9 |
 | ghost | 9 |
-| dropbox | 8 |
-| spotify | 7 |
+| spotify | 8 |
 | supabase | 7 |
 | monarch | 6 |
 | sentry | 6 |
 | clerk | 4 |
+| discord | 4 |
 | mongodb | 4 |
-| discord | 3 |
 | redis-upstash | 3 |
 
 A reference is a discovery signal, not proof that credentials exist, data is fresh, or the integration is healthy. Operational status remains with the owning repository, provider, or control-plane evidence.
@@ -1030,7 +1030,7 @@ Source page: [Devices & Hosts](https://superagents-docs.vercel.app/estate/device
 
 # Devices & Hosts
 
-> Snapshot: **November 2, 2026 at 6:08 p.m.**. Device declarations were parsed from the canonical storage policy revision `054d441c0ccc4142`; verification state comes from this audit run.
+> Snapshot: **December 18, 2026 at 4:40 p.m.**. Device declarations were parsed from the canonical storage policy revision `b6ffe2cdde0d11fd`; verification state comes from this audit run.
 
 | Device | Role | Verification | Evidence |
 |---|---|---|---|
@@ -1066,47 +1066,47 @@ Source page: [Repository Coverage](https://superagents-docs.vercel.app/estate/re
 
 # Repository Coverage
 
-> Snapshot: **November 2, 2026 at 6:08 p.m.**. Generated from the authenticated GitHub account inventory and repository trees.
+> Snapshot: **December 18, 2026 at 4:40 p.m.**. Generated from the authenticated GitHub account inventory and repository trees.
 
 ## GitHub estate
 
 | Measurement | Count |
 |---|---:|
-| Total accessible | 168 |
+| Total accessible | 174 |
 | Owners and organizations | 4 |
-| Active | 136 |
-| Archived | 32 |
-| Private | 102 |
+| Active | 143 |
+| Archived | 31 |
+| Private | 108 |
 | Public | 66 |
 | Forks | 1 |
-| Accounted for | 168 |
-| Non-empty trees scanned | 160 |
+| Accounted for | 174 |
+| Non-empty trees scanned | 166 |
 | Empty repositories | 8 |
 | Scan failures | 0 |
 | Truncated trees | 0 |
-| Declaration files selected | 738 |
-| Declaration files inspected | 738 |
+| Declaration files selected | 775 |
+| Declaration files inspected | 775 |
 | Declaration file read failures | 0 |
 
-All 168 repositories accessible through ownership, organization membership, or collaboration were accounted for. The difference between total repositories and scanned trees is explained by empty repositories, not silent scan failures.
+All 174 repositories accessible through ownership, organization membership, or collaboration were accounted for. The difference between total repositories and scanned trees is explained by empty repositories, not silent scan failures.
 
 ## Documentation signals
 
 | Signal | Count |
 |---|---:|
-| Repositories with documentation | 153 |
-| Repositories with a root README | 142 |
-| Repositories with a docs directory | 63 |
-| Repositories with agent instructions | 78 |
-| Repositories with GitHub workflows | 30 |
-| Documentation files discovered | 12,670 |
-| Agentic repositories | 95 |
-| Agentic repositories with instructions | 78 |
-| Active repositories with documentation | 126 |
-| Active repositories with a root README | 116 |
-| Active repositories with agent instructions | 69 |
-| Active agentic repositories | 82 |
-| Active agentic repositories with instructions | 69 |
+| Repositories with documentation | 159 |
+| Repositories with a root README | 148 |
+| Repositories with a docs directory | 67 |
+| Repositories with agent instructions | 83 |
+| Repositories with GitHub workflows | 32 |
+| Documentation files discovered | 12,935 |
+| Agentic repositories | 99 |
+| Agentic repositories with instructions | 83 |
+| Active repositories with documentation | 133 |
+| Active repositories with a root README | 123 |
+| Active repositories with agent instructions | 75 |
+| Active agentic repositories | 87 |
+| Active agentic repositories with instructions | 75 |
 
 These are structural signals. A README or instructions file can still be stale, incomplete, or incorrect; each active project remains responsible for its own source-of-truth documentation and deployment proof.
 
@@ -1203,112 +1203,118 @@ Private repositories use snapshot-scoped opaque IDs because this source reposito
 | `private-012` | private | active | tree-scanned | yes | no | not-applicable | 0 |
 | `private-013` | private | active | tree-scanned | yes | yes | present | 2 |
 | `private-014` | private | active | tree-scanned | yes | yes | **gap** | 0 |
-| `private-015` | private | active | tree-scanned | yes | no | not-applicable | 1 |
+| `private-015` | private | active | tree-scanned | yes | yes | present | 2 |
 | `private-016` | private | archived | tree-scanned | yes | no | not-applicable | 0 |
 | `private-017` | private | active | tree-scanned | yes | no | not-applicable | 2 |
 | `private-018` | private | active | tree-scanned | yes | no | not-applicable | 2 |
-| `private-019` | private | active | tree-scanned | yes | yes | **gap** | 7 |
-| `private-020` | private | active | tree-scanned | yes | yes | present | 7 |
-| `private-021` | private | active | tree-scanned | no | no | not-applicable | 0 |
-| `private-022` | private | active | tree-scanned | yes | yes | present | 10 |
-| `private-023` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-024` | private | active | tree-scanned | yes | yes | present | 6 |
-| `private-025` | private | active | tree-scanned | no | yes | **gap** | 0 |
-| `private-026` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-027` | private | active | tree-scanned | yes | yes | present | 7 |
-| `private-028` | private | active | tree-scanned | yes | yes | present | 5 |
-| `private-029` | private | active | tree-scanned | yes | yes | present | 6 |
-| `private-030` | private | active | tree-scanned | yes | no | not-applicable | 2 |
-| `private-031` | private | active | tree-scanned | yes | yes | present | 10 |
-| `private-032` | private | active | tree-scanned | yes | yes | **gap** | 1 |
-| `private-033` | private | archived | tree-scanned | yes | yes | present | 3 |
-| `private-034` | private | active | tree-scanned | yes | yes | present | 8 |
-| `private-035` | private | active | tree-scanned | yes | yes | present | 14 |
-| `private-036` | private | active | tree-scanned | yes | yes | present | 4 |
+| `private-019` | private | active | tree-scanned | yes | yes | **gap** | 6 |
+| `private-020` | private | active | tree-scanned | yes | yes | present | 1 |
+| `private-021` | private | active | tree-scanned | yes | yes | present | 7 |
+| `private-022` | private | active | tree-scanned | no | no | not-applicable | 0 |
+| `private-023` | private | active | tree-scanned | yes | yes | present | 10 |
+| `private-024` | private | active | tree-scanned | yes | no | not-applicable | 0 |
+| `private-025` | private | active | tree-scanned | yes | yes | present | 6 |
+| `private-026` | private | active | tree-scanned | no | yes | **gap** | 0 |
+| `private-027` | private | active | tree-scanned | yes | no | not-applicable | 0 |
+| `private-028` | private | active | tree-scanned | yes | yes | present | 7 |
+| `private-029` | private | active | tree-scanned | yes | yes | present | 5 |
+| `private-030` | private | active | tree-scanned | yes | yes | present | 6 |
+| `private-031` | private | active | tree-scanned | yes | no | not-applicable | 2 |
+| `private-032` | private | active | tree-scanned | yes | yes | present | 11 |
+| `private-033` | private | active | tree-scanned | yes | yes | present | 2 |
+| `private-034` | private | active | tree-scanned | yes | yes | present | 6 |
+| `private-035` | private | active | tree-scanned | yes | yes | present | 8 |
+| `private-036` | private | active | tree-scanned | yes | yes | present | 14 |
 | `private-037` | private | active | tree-scanned | yes | yes | present | 4 |
-| `private-038` | private | active | tree-scanned | yes | yes | present | 6 |
-| `private-039` | private | active | tree-scanned | yes | yes | present | 7 |
-| `private-040` | private | active | tree-scanned | yes | yes | present | 8 |
-| `private-041` | private | active | tree-scanned | yes | yes | present | 2 |
-| `private-042` | private | active | tree-scanned | yes | yes | present | 1 |
-| `private-043` | private | active | tree-scanned | yes | yes | present | 14 |
-| `private-044` | private | active | tree-scanned | yes | no | not-applicable | 1 |
-| `private-045` | private | active | tree-scanned | yes | yes | **gap** | 1 |
-| `private-046` | private | active | tree-scanned | yes | yes | present | 3 |
-| `private-047` | private | active | tree-scanned | yes | yes | present | 3 |
-| `private-048` | private | active | tree-scanned | yes | yes | present | 3 |
-| `private-049` | private | active | tree-scanned | yes | yes | **gap** | 2 |
-| `private-050` | private | active | tree-scanned | yes | yes | present | 2 |
-| `private-051` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-052` | private | active | tree-scanned | yes | yes | present | 1 |
-| `private-053` | private | active | tree-scanned | yes | yes | present | 7 |
-| `private-054` | private | active | empty | no | no | not-applicable | 0 |
-| `private-055` | private | active | tree-scanned | yes | no | not-applicable | 1 |
-| `private-056` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-057` | private | active | tree-scanned | yes | yes | present | 8 |
-| `private-058` | private | active | tree-scanned | yes | yes | present | 6 |
-| `private-059` | private | active | tree-scanned | yes | yes | present | 2 |
-| `private-060` | private | archived | empty | no | no | not-applicable | 0 |
-| `private-061` | private | active | tree-scanned | yes | yes | present | 15 |
-| `private-062` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-063` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-064` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-065` | private | archived | tree-scanned | yes | yes | present | 9 |
-| `private-066` | private | archived | tree-scanned | yes | yes | present | 2 |
-| `private-067` | private | archived | tree-scanned | yes | yes | present | 1 |
+| `private-038` | private | active | tree-scanned | yes | yes | present | 5 |
+| `private-039` | private | active | tree-scanned | yes | yes | present | 6 |
+| `private-040` | private | active | tree-scanned | yes | yes | present | 7 |
+| `private-041` | private | active | tree-scanned | yes | no | not-applicable | 0 |
+| `private-042` | private | active | tree-scanned | yes | yes | present | 8 |
+| `private-043` | private | active | tree-scanned | yes | yes | present | 2 |
+| `private-044` | private | active | tree-scanned | yes | yes | present | 1 |
+| `private-045` | private | active | tree-scanned | yes | yes | present | 14 |
+| `private-046` | private | active | tree-scanned | yes | no | not-applicable | 1 |
+| `private-047` | private | active | tree-scanned | yes | yes | **gap** | 1 |
+| `private-048` | private | active | tree-scanned | yes | yes | present | 4 |
+| `private-049` | private | active | tree-scanned | yes | no | not-applicable | 1 |
+| `private-050` | private | active | tree-scanned | yes | no | not-applicable | 1 |
+| `private-051` | private | active | tree-scanned | yes | yes | present | 3 |
+| `private-052` | private | active | tree-scanned | yes | yes | present | 3 |
+| `private-053` | private | active | tree-scanned | yes | yes | **gap** | 2 |
+| `private-054` | private | active | tree-scanned | yes | yes | present | 2 |
+| `private-055` | private | active | tree-scanned | yes | no | not-applicable | 0 |
+| `private-056` | private | active | tree-scanned | yes | yes | present | 1 |
+| `private-057` | private | active | tree-scanned | yes | yes | present | 7 |
+| `private-058` | private | active | empty | no | no | not-applicable | 0 |
+| `private-059` | private | active | tree-scanned | yes | no | not-applicable | 1 |
+| `private-060` | private | active | tree-scanned | yes | yes | present | 7 |
+| `private-061` | private | active | tree-scanned | yes | yes | present | 8 |
+| `private-062` | private | active | tree-scanned | yes | yes | present | 6 |
+| `private-063` | private | active | tree-scanned | yes | yes | present | 2 |
+| `private-064` | private | archived | empty | no | no | not-applicable | 0 |
+| `private-065` | private | active | tree-scanned | yes | yes | present | 15 |
+| `private-066` | private | active | tree-scanned | yes | no | not-applicable | 0 |
+| `private-067` | private | active | tree-scanned | yes | no | not-applicable | 0 |
 | `private-068` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-069` | private | active | tree-scanned | yes | yes | present | 10 |
-| `private-070` | private | active | tree-scanned | yes | yes | present | 17 |
-| `private-071` | private | active | tree-scanned | yes | yes | present | 4 |
-| `private-072` | private | active | tree-scanned | yes | yes | present | 8 |
-| `private-073` | private | active | tree-scanned | yes | yes | present | 18 |
-| `private-074` | private | active | empty | no | no | not-applicable | 0 |
-| `private-075` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-076` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-077` | private | active | tree-scanned | yes | yes | **gap** | 2 |
-| `private-078` | private | active | tree-scanned | yes | yes | present | 1 |
-| `private-079` | private | active | tree-scanned | yes | yes | **gap** | 0 |
-| `private-080` | private | active | tree-scanned | yes | yes | present | 1 |
-| `private-081` | private | archived | tree-scanned | yes | yes | **gap** | 0 |
-| `private-082` | private | archived | tree-scanned | yes | yes | present | 2 |
-| `private-083` | private | active | tree-scanned | no | no | not-applicable | 0 |
-| `private-084` | private | active | tree-scanned | yes | yes | present | 8 |
-| `private-085` | private | active | tree-scanned | yes | yes | present | 5 |
-| `private-086` | private | active | tree-scanned | yes | yes | present | 4 |
-| `private-087` | private | active | tree-scanned | yes | yes | present | 1 |
-| `private-088` | private | active | tree-scanned | yes | yes | present | 1 |
-| `private-089` | private | active | tree-scanned | yes | yes | present | 3 |
-| `private-090` | private | active | tree-scanned | yes | yes | present | 4 |
-| `private-091` | private | active | tree-scanned | yes | yes | present | 3 |
-| `private-092` | private | active | tree-scanned | yes | yes | **gap** | 3 |
-| `private-093` | private | active | tree-scanned | yes | no | not-applicable | 1 |
-| `private-094` | private | active | tree-scanned | yes | yes | present | 4 |
-| `private-095` | private | active | tree-scanned | yes | yes | present | 2 |
+| `private-069` | private | active | tree-scanned | yes | no | not-applicable | 1 |
+| `private-070` | private | archived | tree-scanned | yes | yes | present | 9 |
+| `private-071` | private | archived | tree-scanned | yes | yes | present | 2 |
+| `private-072` | private | archived | tree-scanned | yes | yes | present | 1 |
+| `private-073` | private | active | tree-scanned | yes | yes | present | 2 |
+| `private-074` | private | active | tree-scanned | yes | yes | present | 10 |
+| `private-075` | private | active | tree-scanned | yes | yes | present | 16 |
+| `private-076` | private | active | tree-scanned | yes | yes | present | 5 |
+| `private-077` | private | active | tree-scanned | yes | yes | present | 8 |
+| `private-078` | private | active | tree-scanned | yes | yes | present | 18 |
+| `private-079` | private | active | empty | no | no | not-applicable | 0 |
+| `private-080` | private | active | tree-scanned | yes | no | not-applicable | 0 |
+| `private-081` | private | active | tree-scanned | yes | no | not-applicable | 0 |
+| `private-082` | private | active | tree-scanned | yes | yes | **gap** | 2 |
+| `private-083` | private | active | tree-scanned | yes | yes | present | 1 |
+| `private-084` | private | active | tree-scanned | yes | yes | **gap** | 0 |
+| `private-085` | private | active | tree-scanned | yes | yes | present | 1 |
+| `private-086` | private | archived | tree-scanned | yes | yes | **gap** | 0 |
+| `private-087` | private | archived | tree-scanned | yes | yes | present | 2 |
+| `private-088` | private | active | tree-scanned | no | no | not-applicable | 0 |
+| `private-089` | private | active | tree-scanned | yes | yes | present | 8 |
+| `private-090` | private | active | tree-scanned | yes | yes | present | 5 |
+| `private-091` | private | active | tree-scanned | yes | yes | present | 4 |
+| `private-092` | private | active | tree-scanned | yes | yes | present | 1 |
+| `private-093` | private | active | tree-scanned | yes | yes | present | 1 |
+| `private-094` | private | active | tree-scanned | yes | yes | present | 3 |
+| `private-095` | private | active | tree-scanned | yes | yes | present | 4 |
 | `private-096` | private | active | tree-scanned | yes | yes | present | 3 |
-| `private-097` | private | active | tree-scanned | yes | no | not-applicable | 1 |
-| `private-098` | private | active | tree-scanned | yes | no | not-applicable | 0 |
-| `private-099` | private | active | tree-scanned | yes | yes | present | 10 |
-| `private-100` | private | active | tree-scanned | yes | no | not-applicable | 1 |
-| `private-101` | private | active | tree-scanned | yes | yes | present | 2 |
-| `private-102` | private | active | tree-scanned | yes | yes | present | 3 |
+| `private-097` | private | active | tree-scanned | yes | yes | **gap** | 3 |
+| `private-098` | private | active | tree-scanned | yes | no | not-applicable | 1 |
+| `private-099` | private | active | tree-scanned | yes | yes | present | 4 |
+| `private-100` | private | active | tree-scanned | yes | yes | present | 2 |
+| `private-101` | private | active | tree-scanned | yes | yes | present | 3 |
+| `private-102` | private | active | tree-scanned | yes | no | not-applicable | 1 |
+| `private-103` | private | active | tree-scanned | yes | no | not-applicable | 0 |
+| `private-104` | private | active | tree-scanned | yes | yes | present | 10 |
+| `private-105` | private | active | tree-scanned | yes | no | not-applicable | 1 |
+| `private-106` | private | active | tree-scanned | yes | no | not-applicable | 1 |
+| `private-107` | private | active | tree-scanned | yes | yes | present | 6 |
+| `private-108` | private | active | tree-scanned | yes | yes | present | 3 |
 
 ## Local checkout coverage
 
 | Measurement | Count |
 |---|---:|
-| Checkout directories | 86 |
-| Unique GitHub remotes | 55 |
-| Authenticated-estate GitHub remotes | 47 |
-| Personal-owner GitHub remotes | 47 |
-| External GitHub remotes | 8 |
-| Duplicate/worktree checkout directories | 31 |
+| Checkout directories | 83 |
+| Unique GitHub remotes | 44 |
+| Authenticated-estate GitHub remotes | 40 |
+| Personal-owner GitHub remotes | 40 |
+| External GitHub remotes | 4 |
+| Duplicate/worktree checkout directories | 39 |
 | Personal-owner checkouts outside the internal code root | 2 |
 
 Multiple checkout directories primarily represent worktrees or deliberate parallel work. Remote-only repositories are cloned into internal storage on demand; the external SSD is not an active repository source.
 
 ## Material documentation gap
 
-13 active repositories with high-confidence agentic signals do not expose a recognized AGENTS.md, CLAUDE.md, GEMINI.md, GROK.md, or CODEX.md instruction file. The catalog marks every affected row as **gap** without publishing private names.
+12 active repositories with high-confidence agentic signals do not expose a recognized AGENTS.md, CLAUDE.md, GEMINI.md, GROK.md, or CODEX.md instruction file. The catalog marks every affected row as **gap** without publishing private names.
 
 [Back to table of contents](#table-of-contents)
 
@@ -1789,7 +1795,7 @@ Source page: [Capability Inventory](https://superagents-docs.vercel.app/referenc
 
 > Generated from `config/capability-inventory.json`. Do not edit this page directly.
 
-**Snapshot:** 2026-11-02T17:53:30-05:00
+**Snapshot:** 2026-12-18T21:40:05.532Z
 
 **Scope:** Complete at the sanitized capability-group level. Private agent names, job names, personal schedules, and machine paths remain in their owning private inventories.
 
@@ -1797,17 +1803,17 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 
 | Inventory | Runtime | Count | Detail | State |
 |---|---|---|---|---|
-| [Codex personal skills](#codex-personal-skills) | Codex | 84 | item | active and resolvable |
-| [Codex managed plugin installs](#codex-managed-plugin-installs) | Codex | 23 | item | installed; capability activation is task-specific |
+| [Codex personal skills](#codex-personal-skills) | Codex | 31 | item | active and resolvable |
+| [Codex managed plugin installs](#codex-managed-plugin-installs) | Codex | 26 | item | installed; capability activation is task-specific |
 | [Codex MCP services](#codex-mcp-services) | Codex | 7 | item | configured |
 | [Claude specialist agents](#claude-specialist-agents) | Claude Code | 115 | grouped-private | active private catalog |
-| [Claude slash commands](#claude-slash-commands) | Claude Code | 150 | grouped-private | active private catalog |
-| [Claude standalone skills](#claude-standalone-skills) | Claude Code | 89 | item | active |
+| [Claude slash commands](#claude-slash-commands) | Claude Code | 151 | grouped-private | active private catalog |
+| [Claude standalone skills](#claude-standalone-skills) | Claude Code | 38 | item | active |
 | [Claude plugins](#claude-plugins) | Claude Code | 14 | item | 14 registered; 12 enabled |
-| [Hermes profiles](#hermes-profiles) | Hermes | 7 | item | active |
-| [Hermes scheduled jobs](#hermes-scheduled-jobs) | Hermes | 93 | grouped-private | 38 enabled; 55 paused |
-| [Hermes active skills](#hermes-active-skills) | Hermes | 118 | grouped-private | active skill root; the rule counts 118 manifests including the archive folder and skips 55 symlinked gstack skills |
-| [Companion and compatibility capabilities](#companion-and-compatibility-capabilities) | Gemini, Grok, OpenClaw, and OpenCode | 19 | grouped | companions installed; compatibility runtimes absent |
+| [Hermes profiles](#hermes-profiles) | Hermes | 8 | item | active |
+| [Hermes scheduled jobs](#hermes-scheduled-jobs) | Hermes | 130 | grouped-private | 68 enabled and 62 paused |
+| [Hermes active skills](#hermes-active-skills) | Hermes | 120 | grouped-private | Includes archived manifests. The count excludes linked directories. |
+| [Companion and compatibility capabilities](#companion-and-compatibility-capabilities) | Gemini, Grok, OpenClaw, and OpenCode | 19 | grouped | OpenCode installed, OpenClaw absent |
 
 ## Codex personal skills
 
@@ -1815,7 +1821,7 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 
 **State:** active and resolvable
 
-**Published count:** 84
+**Published count:** 31
 
 **Detail level:** item
 
@@ -1830,81 +1836,28 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 | browser-fallback-artifacts | Recoverable browser fallback artifacts |
 | canary | Post-deployment monitoring |
 | check-resolvable | Routing and duplicate audit |
+| clear-writing | House writing rules |
 | corporations-canada-annual-return | Federal annual-return operations |
 | design-shotgun | Parallel design exploration |
 | docs-audit | Documentation reconciliation |
 | ensembl3-workflows | Ensembl3 operations |
 | ensemble-studio | Shopify application studio |
-| funding-credit-agent | Research, screen and prepare Canadian and Quebec founder-salary funding and R&D tax-credit claims with evidence |
-| gstack | Router for the gstack skill suite |
-| gstack-autoplan | Auto-review pipeline that runs the CEO, design, eng and DX review skills sequentially with auto-decisions |
-| gstack-benchmark | Performance regression detection using the browse daemon |
-| gstack-benchmark-models | Cross-model benchmark for gstack skills |
-| gstack-browse | Fast headless browser for QA testing and site dogfooding |
-| gstack-canary | Post-deploy canary monitoring |
-| gstack-careful | Safety guardrails for destructive commands |
-| gstack-claude | Claude Code CLI wrapper for non-Claude hosts - three modes |
-| gstack-context-restore | Restore working context saved earlier by /context-save |
-| gstack-context-save | Save working context |
-| gstack-cso | Chief Security Officer mode |
-| gstack-design-consultation | Design consultation: product understanding, landscape research and a proposed design system with previews |
-| gstack-design-html | Design finalization: generates production-quality Pretext-native HTML/CSS |
-| gstack-design-review | Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them |
-| gstack-design-shotgun | Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate |
-| gstack-devex-review | Live developer experience audit |
-| gstack-diagram | Turn an English description or Mermaid source into a diagram triplet: source, editable Excalidraw file, rendered image |
-| gstack-document-generate | Generate missing documentation from scratch for a feature, module, or entire project |
-| gstack-document-release | Post-ship documentation update |
-| gstack-freeze | Restrict file edits to a specific directory for the session |
-| gstack-guard | Full safety mode: destructive command warnings + directory-scoped edits |
-| gstack-health | Code quality dashboard |
-| gstack-investigate | Systematic debugging with root cause investigation |
-| gstack-ios-clean | Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app |
-| gstack-ios-design-review | Visual design audit for iOS apps on real hardware |
-| gstack-ios-fix | Autonomous iOS bug fixer |
-| gstack-ios-qa | Live-device iOS QA for SwiftUI apps |
-| gstack-ios-sync | Regenerate the iOS debug bridge against the latest upstream gstack templates |
-| gstack-land-and-deploy | Land and deploy workflow |
-| gstack-landing-report | Read-only queue dashboard for workspace-aware ship |
-| gstack-learn | Manage project learnings |
-| gstack-make-pdf | Turn any markdown file into a publication-quality PDF |
-| gstack-office-hours | YC Office Hours — two modes |
-| gstack-open-gstack-browser | Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in |
-| gstack-pair-agent | Pair a remote AI agent with your browser |
-| gstack-plan-ceo-review | CEO/founder-mode plan review |
-| gstack-plan-design-review | Designer's eye plan review — interactive, like CEO and Eng review |
-| gstack-plan-devex-review | Interactive developer experience plan review |
-| gstack-plan-eng-review | Eng manager-mode plan review |
-| gstack-plan-tune | Self-tuning question sensitivity + developer psychographic for gstack (v1: observational) |
-| gstack-qa | Systematically QA test a web application and fix bugs found |
-| gstack-qa-only | Report-only QA testing |
-| gstack-retro | Weekly engineering retrospective |
-| gstack-review | Pre-landing PR review |
-| gstack-scrape | Pull data from a web page |
-| gstack-setup-browser-cookies | Import cookies from your real Chromium browser into the headless browse session |
-| gstack-setup-deploy | Configure deployment settings for /land-and-deploy |
-| gstack-setup-gbrain | Set up gbrain for this coding agent: install the CLI, initialize a local PGLite or Supabase brain, register MCP, capture per-remote trust policy |
-| gstack-ship | Ship workflow: detect + merge base branch, run tests, review diff, bump VERSION, update CHANGELOG, commit, push, create PR |
-| gstack-skillify | Codify the most recent successful /scrape flow into a permanent browser-skill on disk |
-| gstack-spec | Turn vague intent into a precise, executable spec in five phases |
-| gstack-sync-gbrain | Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md |
-| gstack-unfreeze | Clear the freeze boundary set by /freeze, allowing edits to all directories again |
-| gstack-upgrade | Upgrade gstack to the latest version |
 | guard | Maximum-safety execution mode |
 | ideal-state | System and project ideal-state analysis |
 | interview-recruiter | Find and screen research interviewees for an active study and track sampling gaps |
 | issue-sliced-implementation | Issue-to-slice implementation routing |
-| marketing-engineering | Design, install, and operate reusable evidence-led marketing systems across software projects |
 | merchant-research | Turn a merchant or brand URL into an independently reviewed, evidence-backed agentic-commerce opportunity report |
 | monarch-monthly-audit | Monthly finance-data audit |
 | no-ai-slop | Human writing edit pass |
 | office-hours | Adversarial product interrogation |
+| open-models | Model selection and worker tasks |
 | pdf | PDF reading, creation, and review |
 | plan-ceo-review | Founder-mode plan review |
 | public-writing | Standard for any public text under Gui’s name or brands: positions, voice, approved stories, delivery checks |
 | quality-gate | Independent complex-work challenge |
 | quebec-corporate-annual-compliance | Quebec annual compliance |
 | research-interviewer | Conduct user research interviews and archive transcripts, consent and evidence-linked findings |
+| send-to-kindle | Kindle delivery |
 | shopify-visual-gift-enrichment | Evidence-backed commerce enrichment |
 | skillify | Workflow-to-skill conversion |
 | spec | Intent-to-executable-spec conversion |
@@ -1916,7 +1869,7 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 
 **State:** installed; capability activation is task-specific
 
-**Published count:** 23
+**Published count:** 26
 
 **Detail level:** item
 
@@ -1939,6 +1892,7 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 | Google Contacts | Connected contact workflows |
 | Google Drive | Drive, Docs, Sheets, and Slides |
 | Lovable | Connected product-building workflows |
+| Notion | Notion workspace tools |
 | OpenAI Templates | Managed artifact templates |
 | Pages | Pages and spaces in ChatGPT Space |
 | Plugin Management | Plugin discovery and inspection |
@@ -1947,7 +1901,9 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 | Slack | Connected messaging workflows |
 | Unified Computer Use | Cross-surface computer interaction |
 | Vercel | Application, AI, deployment, and platform workflows |
-| Visualize | Interactive visualizations |
+| Video Tool | Video analysis |
+| Visualize (bundled) | Interactive visualizations |
+| Visualize (curated) | Visualization tools |
 | Work Pets | Animated companion pets for ChatGPT Work mode |
 
 ## Codex MCP services
@@ -2004,7 +1960,7 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 
 **State:** active private catalog
 
-**Published count:** 150
+**Published count:** 151
 
 **Detail level:** grouped-private
 
@@ -2028,7 +1984,7 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 
 **State:** active
 
-**Published count:** 89
+**Published count:** 38
 
 **Detail level:** item
 
@@ -2040,29 +1996,10 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 |---|---|
 | Figma | Design workflows |
 | Prompting | Prompt design |
-| _gstack-command | Router for the gstack skill suite |
 | agent-coordination | Share active-outcome context, read peer updates, request specific blocker help, acknowledge tested help and retain provisional lessons |
 | annual-review | Annual synthesis |
-| autoplan | Auto-review pipeline that runs the CEO, design, eng and DX review skills sequentially with auto-decisions |
-| benchmark | Performance regression detection using the browse daemon |
-| benchmark-models | Cross-model benchmark for gstack skills |
-| browse | Fast headless browser for QA testing and site dogfooding |
 | call | Bounded calling workflow |
-| canary | Post-deploy canary monitoring |
-| careful | Safety guardrails for destructive commands |
-| codex | OpenAI Codex CLI wrapper — three modes |
-| connect-chrome | Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in |
-| context-restore | Restore working context saved earlier by /context-save |
-| context-save | Save working context |
-| cso | Chief Security Officer mode |
-| design-consultation | Design consultation: product understanding, landscape research and a proposed design system with previews |
-| design-html | Design finalization: generates production-quality Pretext-native HTML/CSS |
-| design-review | Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them |
-| design-shotgun | Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate |
-| devex-review | Live developer experience audit |
-| diagram | Turn an English description or Mermaid source into a diagram triplet: source, editable Excalidraw file, rendered image |
-| document-generate | Generate missing documentation from scratch for a feature, module, or entire project |
-| document-release | Post-ship documentation update |
+| clear-writing | House writing rules |
 | firecrawl | Core web research |
 | firecrawl-agent | Autonomous extraction |
 | firecrawl-build-interact | Dynamic-page integration |
@@ -2078,53 +2015,21 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 | firecrawl-research-index | Paper discovery |
 | firecrawl-scrape | Single-page extraction |
 | firecrawl-search | Web search |
-| freeze | Restrict file edits to a specific directory for the session |
 | github-projects | GitHub project operations |
 | gstack | Router for the gstack skill suite |
-| gstack-upgrade | Upgrade gstack to the latest version |
-| guard | Full safety mode: destructive command warnings + directory-scoped edits |
-| health | Code quality dashboard |
 | ideal-state | Decide whether a system, product or workflow needs an Ideal State Analysis, pick the altitude, then draft, challenge or audit it |
 | impeccable | Design, critique, polish or harden a frontend interface against a direction contract |
 | interview-recruiter | Find and screen research interviewees for an active study and track sampling gaps |
-| investigate | Systematic debugging with root cause investigation |
-| ios-clean | Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app |
-| ios-design-review | Visual design audit for iOS apps on real hardware |
-| ios-fix | Autonomous iOS bug fixer |
-| ios-qa | Live-device iOS QA for SwiftUI apps |
-| ios-sync | Regenerate the iOS debug bridge against the latest upstream gstack templates |
-| land-and-deploy | Land and deploy workflow |
-| landing-report | Read-only queue dashboard for workspace-aware ship |
-| learn | Manage project learnings |
-| make-pdf | Turn any markdown file into a publication-quality PDF |
-| marketing-engineering | Design, install, and operate reusable evidence-led marketing systems across software projects |
+| iphone-cleanup | iPhone storage cleanup |
+| loom | Loom recordings |
 | monthly-review | Monthly synthesis |
 | morning-brief | Daily briefing |
 | no-ai-slop | Human writing edit pass |
-| office-hours | YC Office Hours — two modes |
-| open-gstack-browser | Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in |
-| pair-agent | Pair a remote AI agent with your browser |
-| plan-ceo-review | CEO/founder-mode plan review |
-| plan-design-review | Designer's eye plan review — interactive, like CEO and Eng review |
-| plan-devex-review | Interactive developer experience plan review |
-| plan-eng-review | Eng manager-mode plan review |
-| plan-tune | Self-tuning question sensitivity + developer psychographic for gstack (v1: observational) |
+| open-models | Model selection and worker tasks |
 | public-writing | Standard for any public text under Gui’s name or brands: positions, voice, approved stories, delivery checks |
-| qa | Systematically QA test a web application and fix bugs found |
-| qa-only | Report-only QA testing |
 | quarterly-review | Quarterly synthesis |
 | research-interviewer | Conduct user research interviews and archive transcripts, consent and evidence-linked findings |
-| retro | Weekly engineering retrospective |
-| review | Pre-landing PR review |
-| scrape | Pull data from a web page |
-| setup-browser-cookies | Import cookies from your real Chromium browser into the headless browse session |
-| setup-deploy | Configure deployment settings for /land-and-deploy |
-| setup-gbrain | Set up gbrain for this coding agent: install the CLI, initialize a local PGLite or Supabase brain, register MCP, capture per-remote trust policy |
-| ship | Ship workflow: detect + merge base branch, run tests, review diff, bump VERSION, update CHANGELOG, commit, push, create PR |
-| skillify | Codify the most recent successful /scrape flow into a permanent browser-skill on disk |
-| spec | Turn vague intent into a precise, executable spec in five phases |
-| sync-gbrain | Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md |
-| unfreeze | Clear the freeze boundary set by /freeze, allowing edits to all directories again |
+| send-to-kindle | Kindle delivery |
 | video-use | Conversational video editing |
 | weekly-review | Weekly synthesis |
 
@@ -2165,7 +2070,7 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 
 **State:** active
 
-**Published count:** 7
+**Published count:** 8
 
 **Detail level:** item
 
@@ -2181,15 +2086,16 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 | personal | Personal operations |
 | portfolio-ea-20261022 | Portfolio executive-assistant pilot profile (dated) |
 | research | Research workflows |
+| Additional profile | Private profile directory |
 | tao | Publishing and lead workflows |
 
 ## Hermes scheduled jobs
 
 **Runtime:** Hermes
 
-**State:** 38 enabled; 55 paused
+**State:** 68 enabled and 62 paused
 
-**Published count:** 93
+**Published count:** 130
 
 **Detail level:** grouped-private
 
@@ -2210,9 +2116,9 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 
 **Runtime:** Hermes
 
-**State:** active skill root; the rule counts 118 manifests including the archive folder and skips 55 symlinked gstack skills
+**State:** Includes archived manifests. The count excludes linked directories.
 
-**Published count:** 118
+**Published count:** 120
 
 **Detail level:** grouped-private
 
@@ -2222,27 +2128,27 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 
 | Capability or group | Purpose or state |
 |---|---|
-| Archived under the skill root (.archive) | 53 skills, retired but still counted by the rule |
+| Archived under the skill root (.archive) | 59 skills, retired but still counted by the rule |
 | Apple | 4 skills |
 | Autonomous ai agents | 1 skill |
+| Computer use | 1 skill |
 | Creative | 1 skill |
-| DevOps | 4 skills |
+| DevOps | 3 skills |
 | Email | 2 skills |
-| GitHub | 3 skills |
+| GitHub | 2 skills |
 | Investing | 1 skill |
 | Media | 1 skill |
 | Note taking | 2 skills |
-| Productivity and operations | 33 skills |
+| Productivity and operations | 35 skills |
 | Research | 4 skills |
-| Social media | 1 skill |
-| Software development | 6 skills |
-| Uncategorized top-level | 2 skills |
+| Retrospectives | 1 skill |
+| Software development | 3 skills |
 
 ## Companion and compatibility capabilities
 
 **Runtime:** Gemini, Grok, OpenClaw, and OpenCode
 
-**State:** companions installed; compatibility runtimes absent
+**State:** OpenCode installed, OpenClaw absent
 
 **Published count:** 19
 
@@ -2254,10 +2160,10 @@ This is the complete **sanitized** capability map. Exact private agent and job c
 
 | Capability or group | Purpose or state |
 |---|---|
-| Gemini CLI | One shared Firecrawl MCP; no local skill manifests |
+| Gemini CLI | One shared Firecrawl MCP and one local skill manifest |
 | Grok CLI | Two custom commands and one shared Firecrawl MCP |
 | OpenClaw compatibility | 15 skill manifests; runtime absent |
-| OpenCode compatibility | Configuration assets; runtime absent |
+| OpenCode compatibility | CLI installed |
 
 [Back to table of contents](#table-of-contents)
 
@@ -2478,7 +2384,7 @@ Source page: [System Registry](https://superagents-docs.vercel.app/reference/sys
 
 > Generated from `config/system-registry.json`. Do not edit this page directly.
 
-**Snapshot:** 2026-11-02T17:53:30-05:00
+**Snapshot:** 2026-12-18T21:40:05.532Z
 
 **Scope:** Sanitized architecture and operating metadata only; no credentials, personal context, private URLs, or customer data.
 
@@ -2486,27 +2392,27 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 
 | System | Kind | Status | Last verified |
 |---|---|---|---|
-| [Codex](/runtimes/codex) | interactive agent runtime | active · primary project-delivery surface | 2026-11-02 |
-| [Claude Code](/runtimes/claude-code) | interactive agent runtime | active · specialist catalog and plugin surface | 2026-11-02 |
-| [Hermes](/runtimes/hermes) | persistent agent gateway and scheduler | active · messaging and unattended operations | 2026-11-02 |
+| [Codex](/runtimes/codex) | interactive agent runtime | active · primary project-delivery surface | 2026-12-18 |
+| [Claude Code](/runtimes/claude-code) | interactive agent runtime | active · specialist catalog and plugin surface | 2026-12-18 |
+| [Hermes](/runtimes/hermes) | persistent agent gateway and scheduler | active · messaging and unattended operations | 2026-12-18 |
 | [Context control plane](/context-memory) | automation, evidence, and fleet inventory | active · authoritative automation registry | 2026-09-08 |
-| [Knowledge vault (legacy) and Workspace](/context-memory/storage) | curated context and durable knowledge | active · Workspace is the curated text home; vault is legacy and under review | 2026-11-16 |
-| [Finance (MoneyOS)](/workflows/finance-moneyos) | finance record and CFO operating system | active · contract v2 acknowledged by all 3 required agents | 2026-11-02 |
+| [Knowledge vault (legacy) and Workspace](/context-memory/storage) | curated context and durable knowledge | active · Workspace is the curated text home; vault is legacy and under review | 2026-12-18 |
+| [Finance (MoneyOS)](/workflows/finance-moneyos) | finance record and CFO operating system | active · 1 of 3 required agents acknowledged the current contract | 2026-12-18 |
 | [Shared Firecrawl MCP broker](/capabilities/mcp-tools) | shared web research service | active · shared local service | 2026-09-08 |
-| [Gemini CLI](/runtimes/companions) | companion interactive runtime | installed · bounded companion surface | 2026-11-02 |
-| [Grok CLI](/runtimes/companions) | companion interactive runtime | installed · bounded companion surface | 2026-11-02 |
-| [Compatibility assets](/runtimes/companions) | inactive interoperability files | compatibility-only · no active OpenClaw or OpenCode binary | 2026-09-08 |
+| [Gemini CLI](/runtimes/companions) | companion interactive runtime | installed · bounded companion surface | 2026-12-18 |
+| [Grok CLI](/runtimes/companions) | companion interactive runtime | installed · bounded companion surface | 2026-12-18 |
+| [Compatibility assets](/runtimes/companions) | inactive interoperability files | OpenCode installed, OpenClaw absent | 2026-12-18 |
 | [Super Agents documentation portal](/reference/canonical-sources) | derived documentation and navigation | active · sanitized derived index | 2026-09-09 |
 
 ## Codex
 
 **Status:** active · primary project-delivery surface
 
-**Version:** 0.154.0
+**Version:** 0.177.4
 
 **Owner:** Gui
 
-**Last verified:** 2026-11-02
+**Last verified:** 2026-12-18
 
 | Contract | Value |
 |---|---|
@@ -2518,17 +2424,17 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 | Outputs | Workspace changes, reviews, artifacts, GitHub commits, deployments, and verification evidence |
 | Proof | Targeted checks, full build when required, commit, deploy reference, live checks, and tracking issue comment |
 | Recovery | Install Codex, restore Git repositories and AGENTS.md, restore Git-backed skills, then reconnect plugins and MCP services |
-| Snapshot counts | Usable Top Level Personal Skills: 84; Unresolved Top Level Skill Entries: 0; Managed Plugin Installs: 23; Configured Mcp Servers: 7; Desktop Automations: 1; Active Desktop Automations: 0 |
+| Snapshot counts | Usable Top Level Personal Skills: 31; Unresolved Top Level Skill Entries: 56; Managed Plugin Installs: 26; Configured Mcp Servers: 7; Desktop Automations: 1; Active Desktop Automations: 0 |
 
 ## Claude Code
 
 **Status:** active · specialist catalog and plugin surface
 
-**Version:** 2.1.316
+**Version:** 2.1.352
 
 **Owner:** Gui
 
-**Last verified:** 2026-11-02
+**Last verified:** 2026-12-18
 
 | Contract | Value |
 |---|---|
@@ -2540,17 +2446,17 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 | Outputs | Workspace changes, analysis, artifacts, and delegated agent results |
 | Proof | Repository checks plus the same GitHub/deploy closeout contract used by other coding runtimes |
 | Recovery | Restore the private vault and runtime settings, run the guarded setup workflow, then compare runtime and vault inventories before use |
-| Snapshot counts | Agent Definitions: 115; Slash Commands: 150; Standalone Skill Manifests: 89; Registered Plugins: 14; Enabled Plugins: 12; Path Rules: 5; Hook Files: 3 |
+| Snapshot counts | Agent Definitions: 115; Slash Commands: 151; Standalone Skill Manifests: 38; Registered Plugins: 14; Enabled Plugins: 12; Path Rules: 5; Hook Files: 3 |
 
 ## Hermes
 
 **Status:** active · messaging and unattended operations
 
-**Version:** 0.17.0 · local fork with 39 carried commits
+**Version:** 0.17.0 · local fork with 56 carried commits
 
 **Owner:** Gui
 
-**Last verified:** 2026-11-02
+**Last verified:** 2026-12-18
 
 | Contract | Value |
 |---|---|
@@ -2562,7 +2468,7 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 | Outputs | Slack, Telegram, or Discord replies; local artifacts; monitored workflow results |
 | Proof | Scheduler output plus independent evidence contracts and the Context fleet scoreboard |
 | Recovery | Restore the private Hermes home repository and secrets from 1Password, install the public runtime fork, restore launch services, then run gateway and delivery checks |
-| Snapshot counts | Profiles: 7; Scheduled Jobs: 93; Enabled Jobs: 38; Paused Jobs: 55; Active User Skill Manifests: 118 |
+| Snapshot counts | Profiles: 8; Scheduled Jobs: 130; Enabled Jobs: 68; Paused Jobs: 62; Active User Skill Manifests: 120 |
 
 ## Context control plane
 
@@ -2590,16 +2496,16 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 
 **Status:** active · Workspace is the curated text home; vault is legacy and under review
 
-**Version:** Workspace repository plus legacy vault; File and Folder Standard 2.7
+**Version:** Workspace repository plus legacy vault; File and Folder Standard 2.10
 
 **Owner:** Gui
 
-**Last verified:** 2026-11-16
+**Last verified:** 2026-12-18
 
 | Contract | Value |
 |---|---|
 | Source of truth | Private Workspace repository, which holds the File and Folder Standard; the private legacy vault for older notes |
-| Measurement | File and Folder Standard version 2.7 (updated 2026-11-03) reviewed on 2026-11-16; no volatile count published. |
+| Measurement | File and Folder Standard version 2.10 (updated 2026-11-25) reviewed on 2026-12-18. |
 | Trigger | Human curation, approved automation update, or explicit agent workflow |
 | Permissions | Private repository access; sensitive areas remain encrypted; secrets are prohibited |
 | Inputs | Light text by job in the private Workspace repository (since 2026-09-29); notes written before 2026-09-29 in the legacy vault |
@@ -2610,13 +2516,13 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 
 ## Finance (MoneyOS)
 
-**Status:** active · contract v2 acknowledged by all 3 required agents
+**Status:** active · 1 of 3 required agents acknowledged the current contract
 
-**Version:** 2.0.0
+**Version:** 2.2.0
 
 **Owner:** Chief of Cash (GrokBot) writes; Claude reviews and owns the ruling files; Hermes runs the jobs; Gui rules and moves money
 
-**Last verified:** 2026-11-02
+**Last verified:** 2026-12-18
 
 | Contract | Value |
 |---|---|
@@ -2628,7 +2534,7 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 | Outputs | Transactions ledger, books and tie-outs, clarify and ruling files, balances and debts, payables register, scorecard and savings rate, the Cash Flows sheet, the Cash dashboard snapshot, and the month-end report |
 | Proof | check_sot.py exit 0 on main (last step of run_all.sh, first step of the Claude gate, weekly job); a GO review file per material change; every quoted number names its source file, as-of date and commit |
 | Recovery | Clone the private MoneyOS repository at main, install its Python requirements, run run_all.sh and check_sot.py, re-acknowledge the contract in ACK.md; rebuild the Cash Flows sheet from the repository with the build and apply scripts, never with a spreadsheet import |
-| Snapshot counts | Ledger Rows: 5516; Accounts In Register: 42; Tie Outs Passing: 121; Tie Outs Tieable: 150; Open To Clarify Rows: 217; Open Questions: 11; Contract Ack Rows: 3; Contract Ack Required: 3 |
+| Snapshot counts | Ledger Rows: 6069; Accounts In Register: 46; Tie Outs Passing: 140; Tie Outs Tieable: 157; Open To Clarify Rows: 60; Open Questions: 12; Contract Ack Rows: 1; Contract Ack Required: 3 |
 
 ## Shared Firecrawl MCP broker
 
@@ -2660,7 +2566,7 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 
 **Owner:** Gui
 
-**Last verified:** 2026-11-02
+**Last verified:** 2026-12-18
 
 | Contract | Value |
 |---|---|
@@ -2672,17 +2578,17 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 | Outputs | Analysis and workspace changes when explicitly requested |
 | Proof | Repository-specific verification and GitHub closeout contract |
 | Recovery | Install the CLI, restore non-secret configuration, authenticate, and validate the shared MCP connection |
-| Snapshot counts | Configured Mcp Servers: 1; Local Skill Manifests: 0 |
+| Snapshot counts | Configured Mcp Servers: 1; Local Skill Manifests: 1 |
 
 ## Grok CLI
 
 **Status:** installed · bounded companion surface
 
-**Version:** 1.0.40
+**Version:** 1.0.70
 
 **Owner:** Gui
 
-**Last verified:** 2026-11-02
+**Last verified:** 2026-12-18
 
 | Contract | Value |
 |---|---|
@@ -2698,13 +2604,13 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 
 ## Compatibility assets
 
-**Status:** compatibility-only · no active OpenClaw or OpenCode binary
+**Status:** OpenCode installed, OpenClaw absent
 
-**Version:** not applicable
+**Version:** OpenCode 1.19.5
 
 **Owner:** Gui
 
-**Last verified:** 2026-09-08
+**Last verified:** 2026-12-18
 
 | Contract | Value |
 |---|---|
@@ -2716,7 +2622,7 @@ This registry is a **derived index**, not a replacement for each runtime's sourc
 | Outputs | Portability analysis or converted skill packages |
 | Proof | Install-state check and target-runtime validation |
 | Recovery | Install a target runtime only when deliberately adopted; otherwise retain the assets as inactive references |
-| Snapshot counts | Open Claw Compatibility Skills: 15; Active Runtimes: 0 |
+| Snapshot counts | Open Claw Compatibility Skills: 15; Active Runtimes: 1 |
 
 ## Super Agents documentation portal
 
